@@ -1,4 +1,4 @@
-# 🎬 ReiyoDubber Studio PRO (`v1.3.0`)
+# 🎬 ReiyoDubber Studio PRO (`v1.3.2`)
 
 **All-in-One AI Movie Dubbing, Lip-Sync Subtitling, Vocal Isolation & Video Production Studio for Windows.**
 
@@ -34,7 +34,7 @@
 ## 🚀 Step-by-Step Installation Guide
 
 ### Step 1: Download & Run the Installer
-1. Open the **[Latest Release Page](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)** and download **`ReiyoDubber.Studio.Setup.1.3.0.exe`**.
+1. Open the **[Latest Release Page](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)** and download **`ReiyoDubber.Studio.Setup.1.3.2.exe`**.
 2. Double-click the downloaded `.exe` file to launch the Setup Wizard.
    - *If Windows Defender SmartScreen appears:* click **More info** → **Run anyway**.
 3. Follow the installer wizard (**Hardware Scan → Install Location → Finish**).
@@ -69,7 +69,7 @@ Right-click the **Full Dub / Run All** button in the Timeline Editor to pick you
 
 ### 3. Fast Parallel AI Voice Dubbing (Piseth & Sreymom)
 - **Male / Female Voices:** Automatically matches Male cues to **Piseth** (`km-KH-PisethNeural`) and Female cues to **Sreymom** (`km-KH-SreymomNeural`).
-- **Scrollable Threads Selector (`1T – 12T`):** Hover over the **AI Voice Threads** bar under **Generate Dub** (or in **Settings → AI Voice**) and **scroll your mouse wheel** (or click) to pick parallel generation threads (`1T, 2T, 3T, 4T, 6T, 8T, 10T, 12T`).
+- **Scrollable Threads Selector (`1T – 12T`):** Open **Settings → AI Voice** and hover over the **AI Voice Parallel Threads (Piseth & Sreymom)** card — **scroll your mouse wheel (`↕`)** or click to pick parallel generation threads (`1T, 2T, 3T, 4T, 6T, 8T, 10T, 12T`).
   - *Recommended:* **`4T–6T`** on Core i5 PCs, **`8T–12T`** on fast internet & multi-core CPUs.
 - **Audio Effects:** Add Studio Vocal Reverb per cue (or multi-select cues with `Ctrl+Click`) and enable **Auto-Duck BGM** in the timeline.
 
@@ -81,8 +81,10 @@ Right-click the **Full Dub / Run All** button in the Timeline Editor to pick you
   - **Music Only (BGM)**
   - **Vocals Only**
 
-### 5. Subtitles, 68 CapCut & Premiere Pro Templates, Logos & Blur
-- **68 Built-in Templates:** Open the **Text (`T`)** inspector to browse **68 CapCut & Adobe Premiere Pro** styles (Promo Tickers with endless smooth `Scroll ←` / `Scroll →` / `Scroll ↑`, Khmer Drama, Premiere Lower-Thirds, Cinema, Neon, Festive, Badges).
+### 5. Interactive Video Crop, Top-Right Logo Watermark & 68 CapCut/Premiere Templates
+- **Interactive On-Stage Video Crop:** Right after uploading any video, click the **Crop** icon above the Video Display to drag all **8 corner/edge handles** (or drag inside to reposition) with a live Rule-of-Thirds grid, quick crop presets (`21:9`, `16:9`, `1:1`, `9:16`), **Reset**, and **1:1 pixel-accurate FFmpeg export**.
+- **Top-Right ReiyoDubber Logo Watermark (ON/OFF):** Toggle the frosted **ReiyoDubber Studio** logo watermark at the top-right corner of the video anytime using the **Watermark** button above the Video Display OR inside **Export Studio** (`ReiyoDubber Logo Watermark`) — synced 1:1 between preview and exported MP4.
+- **68 Built-in Templates + Native 60fps Silky-Smooth Scroll Export:** Open the **Text (`T`)** inspector to browse **68 CapCut & Adobe Premiere Pro** styles (Promo Tickers with true frame-locked 30/60fps hardware-composited endless `Scroll ←` / `Scroll →` / `Scroll ↑` with zero stutter or Khmer vowel clipping on any video length, Khmer Drama, Premiere Lower-Thirds, Cinema, Neon, Festive, Badges).
   - Toggle **Keep Text** to preserve your own wording while switching templates.
   - Toggle **Keep Size** to preserve your custom resized font size & X/Y position.
   - Drag any corner handle directly on the video stage to resize freely (`6px – 160px`) with a live `px · °` HUD.
