@@ -1,4 +1,4 @@
-# ReiyoDubber Studio PRO (`v1.3.4`)
+# ReiyoDubber Studio PRO (`v1.3.5`)
 
 **All-in-One Windows AI Movie Dubbing, Lip-Sync Subtitling, Vocal Isolation & Video Production Studio.**
 Translate • Transcribe • Dub • Render
@@ -11,30 +11,31 @@ Translate • Transcribe • Dub • Render
 
 ## Download Latest Installer
 
-**[Download ReiyoDubber Studio Setup v1.3.4 (Latest Release)](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)**
+**[Download ReiyoDubber Studio Setup v1.3.5 (Latest Release)](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)**
 
 > **100% All-in-One Installer:** FFmpeg, FFprobe, Offline Neural Vocal Isolation (`UVR-MDX-NET ONNX`), Embedded Local Backend Server, Khmer Neural TTS Engine (`Piseth` & `Sreymom`), and VoxCPM Voice Cloning support are bundled directly inside the installer — **no manual Node.js, Python, or FFmpeg setup required.**
 
 ---
 
-## What's New in `v1.3.4 PRO`
+## What's New in `v1.3.5 PRO`
 
+- **CapCut & Adobe Premiere Pro 1:1 Subtitle Layout & Export Engine:**
+  - Live Video Display preview and exported MP4 now share the **exact same balanced Canvas font-metric line-wrapping engine** (`subtitleLayout`), guaranteeing identical row counts, identical word breaks, and identical alignment across every aspect ratio (`9:16`, `16:9`, `1:1`, `4:5`, `21:9`) and resolution (`720p`, `1080p`, `4K`).
+  - **Zero Out-of-Row / Zero Clipped Text:** Symmetrical multi-line balancing eliminates ugly 1-word orphans, fixes Khmer vowel/coeng clipping, prevents any word from overflowing out of its row or box, and removes horizontal jitter on Karaoke Pill highlights.
+  - Exact overlay bounding-box measurement guarantees tall multi-line subtitles, thick strokes, shadows, and Karaoke Pop bounces are never cut off during FFmpeg compositing.
 - **80 CapCut & Adobe Premiere Pro Templates + Custom Broadcast Badge Ticker Designer:**
-  - Includes **12 new Broadcast Badge Ticker templates** (customizable pinned left badge + live pill/bar container + native 60fps silky-smooth scrolling text).
-  - Design your own ticker from scratch (custom badge text, badge color, pill background, border, width, corner radius, scroll speed, and direction) and save/reuse your own presets in **My Templates**.
+  - Includes **12 Broadcast Badge Ticker templates** (customizable pinned left badge + pill/bar container + native 60fps silky-smooth scrolling text) + save/reuse your own presets in **My Templates**.
 - **CapCut / Premiere Freestyle Per-Word Color & Font Styling:**
-  - Highlight any specific word or phrase inside the Text Content box to customize **only that selection's** color, font family, bold, or italic — rendered 1:1 in both live stage preview and exported MP4.
+  - Highlight any specific word or phrase inside the Text Content box to customize **only that selection's** color, font family, bold, or italic — rendered 1:1 in preview and exported MP4.
 - **Silky-Smooth Khmer & English Word-Pop Karaoke Subtitles:**
-  - Upgraded Khmer word segmentation (`Intl.Segmenter`) so Khmer sentences with spaces or line breaks highlight smoothly word-by-word instead of jumping whole lines.
-  - Added spring-animated **Karaoke Pop** subtitle mode synced 1:1 between the Video Display and exported video.
+  - Upgraded Khmer word segmentation (`Intl.Segmenter`) with spring-animated **Karaoke Pop**, **Karaoke Gold**, and **Karaoke Pill** modes synced 1:1 between preview and export.
 - **True Multi-Page Job Isolation + Concurrent Same-Page Multitasking:**
-  - Running **Isolate Voice**, **Generate Dub**, or **Transcribe** on Page 1 keeps Page 2 completely independent and idle so you can edit subtitles or prepare other episodes freely.
-  - Run **Isolate Voice**, **Generate Dub**, and **AI Auto Lip-Sync** at the same time on the same page for much faster production.
+  - Page 1 and Page 2 run independently; run **Isolate Voice**, **Generate Dub**, and **AI Auto Lip-Sync** concurrently on the same page.
 - **Fixed Multi-Video Merge Duration Sync:**
-  - Fixed timestamp/timebase drift when uploading and merging 2–3 videos so the timeline and Video Display always show the exact real duration (no inflated timecodes).
-- **Upgraded Bulletproof Auto-Restart Updater (`v1.3.4`):**
-  - Cleanly closes all background processes, shows a sleek live dark-glass upgrade progress splash (`Step 1/3` → `Step 2/3 (Xs)` → `Step 3/3`), and automatically reopens the upgraded version immediately.
-  - Instantly reuses already-verified cached installers so retries skip re-downloading 400+ MB.
+  - Eliminated timestamp/timebase drift when uploading and merging multiple videos so timecodes always match true duration.
+- **Hardened Bulletproof Auto-Restart Updater & Auto-Synced Installer Branding:**
+  - Cleanly closes all background processes, shows a live dark-glass upgrade progress splash (`Step 1/3` → `Step 2/3 (Xs)` → `Step 3/3`), automatically reopens the upgraded version, and reuses cached verified installers.
+  - Installer header banner, installer sidebar, uninstaller sidebar, and setup wizard pages stay 100% synced with the active release version automatically.
 - **Flexible License Tiers:** Supports **1-Day Test (24H)**, **7-Day Trial**, **Monthly**, and **Lifetime** activation keys.
 
 ---
@@ -57,7 +58,7 @@ Translate • Transcribe • Dub • Render
 ## Step-by-Step Installation Guide
 
 ### Step 1: Download & Run Setup
-1. Open the **[Latest Release Page](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)** and download **`ReiyoDubber.Studio.Setup.1.3.4.exe`**.
+1. Open the **[Latest Release Page](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)** and download **`ReiyoDubber.Studio.Setup.1.3.5.exe`**.
 2. Double-click the `.exe` file to start the Setup Wizard.
    - *If Windows Defender SmartScreen appears:* click **More info** → **Run anyway**.
 3. Follow the wizard (**Hardware Scan → Install Folder → Finish**).
