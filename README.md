@@ -1,6 +1,7 @@
-# 🎬 ReiyoDubber Studio PRO (`v1.3.2`)
+# ReiyoDubber Studio PRO (`v1.3.4`)
 
-**All-in-One AI Movie Dubbing, Lip-Sync Subtitling, Vocal Isolation & Video Production Studio for Windows.**
+**All-in-One Windows AI Movie Dubbing, Lip-Sync Subtitling, Vocal Isolation & Video Production Studio.**
+Translate • Transcribe • Dub • Render
 
 [![Latest Release](https://img.shields.io/github/v/release/reiyo-channa1712/reiyodubber-studio-updates?style=for-the-badge&color=10b981&label=Latest%20Version)](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-0ea5e9?style=for-the-badge&logo=windows)](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)
@@ -8,121 +9,146 @@
 
 ---
 
-## ⬇️ Download Latest Installer
+## Download Latest Installer
 
-👉 **[Download ReiyoDubber Studio Setup (Latest Version)](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)**
+**[Download ReiyoDubber Studio Setup v1.3.4 (Latest Release)](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)**
 
-> **100% All-in-One Package:** FFmpeg, FFprobe, Neural Vocal Isolation (ONNX MDX-NET), Local Backend Server, and Khmer Neural TTS Engine are already bundled inside the setup file — **no manual Python, Node.js, or FFmpeg installation required.**
+> **100% All-in-One Installer:** FFmpeg, FFprobe, Offline Neural Vocal Isolation (`UVR-MDX-NET ONNX`), Embedded Local Backend Server, Khmer Neural TTS Engine (`Piseth` & `Sreymom`), and VoxCPM Voice Cloning support are bundled directly inside the installer — **no manual Node.js, Python, or FFmpeg setup required.**
 
 ---
 
-## 💻 System Requirements
+## What's New in `v1.3.4 PRO`
 
-| Component | Minimum (Core i5 Smooth Mode) | Recommended (Pro / Ultra FX) |
+- **80 CapCut & Adobe Premiere Pro Templates + Custom Broadcast Badge Ticker Designer:**
+  - Includes **12 new Broadcast Badge Ticker templates** (customizable pinned left badge + live pill/bar container + native 60fps silky-smooth scrolling text).
+  - Design your own ticker from scratch (custom badge text, badge color, pill background, border, width, corner radius, scroll speed, and direction) and save/reuse your own presets in **My Templates**.
+- **CapCut / Premiere Freestyle Per-Word Color & Font Styling:**
+  - Highlight any specific word or phrase inside the Text Content box to customize **only that selection's** color, font family, bold, or italic — rendered 1:1 in both live stage preview and exported MP4.
+- **Silky-Smooth Khmer & English Word-Pop Karaoke Subtitles:**
+  - Upgraded Khmer word segmentation (`Intl.Segmenter`) so Khmer sentences with spaces or line breaks highlight smoothly word-by-word instead of jumping whole lines.
+  - Added spring-animated **Karaoke Pop** subtitle mode synced 1:1 between the Video Display and exported video.
+- **True Multi-Page Job Isolation + Concurrent Same-Page Multitasking:**
+  - Running **Isolate Voice**, **Generate Dub**, or **Transcribe** on Page 1 keeps Page 2 completely independent and idle so you can edit subtitles or prepare other episodes freely.
+  - Run **Isolate Voice**, **Generate Dub**, and **AI Auto Lip-Sync** at the same time on the same page for much faster production.
+- **Fixed Multi-Video Merge Duration Sync:**
+  - Fixed timestamp/timebase drift when uploading and merging 2–3 videos so the timeline and Video Display always show the exact real duration (no inflated timecodes).
+- **Upgraded Bulletproof Auto-Restart Updater (`v1.3.4`):**
+  - Cleanly closes all background processes, shows a sleek live dark-glass upgrade progress splash (`Step 1/3` → `Step 2/3 (Xs)` → `Step 3/3`), and automatically reopens the upgraded version immediately.
+  - Instantly reuses already-verified cached installers so retries skip re-downloading 400+ MB.
+- **Flexible License Tiers:** Supports **1-Day Test (24H)**, **7-Day Trial**, **Monthly**, and **Lifetime** activation keys.
+
+---
+
+## System Requirements
+
+| Component | Minimum (`Core i5 Smooth` Mode) | Recommended (`Pro` / `Ultra FX`) |
 | :--- | :--- | :--- |
 | **OS** | Windows 10 / 11 (64-bit) | Windows 10 / 11 (64-bit) |
-| **CPU** | Intel Core i5 (6th Gen+) / Ryzen 5 | Intel Core i5/i7 (8th Gen+) / Ryzen 5/7 |
+| **CPU** | Intel Core i5 (6th Gen+) / AMD Ryzen 5 | Intel Core i5/i7 (8th Gen+) / AMD Ryzen 5/7 |
 | **RAM** | 8 GB RAM | 16 GB RAM |
 | **GPU** | Intel HD / UHD / Iris Xe (`h264_qsv`) | NVIDIA GTX/RTX (`nvenc`), AMD (`amf`), or Intel QSV |
 | **Storage** | 2 GB free disk space | 5 GB+ SSD free space |
 | **Browser** | Google Chrome or Microsoft Edge *(for Gemini Web Sign-In)* | Google Chrome or Microsoft Edge |
 
-*During installation, the Setup wizard automatically scans your PC's CPU, RAM, and GPU and auto-tunes Performance Mode (`Core i5 Smooth`, `Ultra FX`, or `Eco Mode`) so your PC stays responsive with zero lag.*
+*During installation, the Setup Wizard automatically scans your PC's CPU, RAM, and GPU and configures Performance Mode (`Core i5 Smooth`, `Ultra FX`, or `Eco Mode`) so Windows stays fast and responsive even during 1080p/4K exports.*
 
 ---
 
-## 🚀 Step-by-Step Installation Guide
+## Step-by-Step Installation Guide
 
-### Step 1: Download & Run the Installer
-1. Open the **[Latest Release Page](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)** and download **`ReiyoDubber.Studio.Setup.1.3.2.exe`**.
-2. Double-click the downloaded `.exe` file to launch the Setup Wizard.
+### Step 1: Download & Run Setup
+1. Open the **[Latest Release Page](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)** and download **`ReiyoDubber.Studio.Setup.1.3.4.exe`**.
+2. Double-click the `.exe` file to start the Setup Wizard.
    - *If Windows Defender SmartScreen appears:* click **More info** → **Run anyway**.
-3. Follow the installer wizard (**Hardware Scan → Install Location → Finish**).
-4. Launch **ReiyoDubber Studio** from your Desktop or Start Menu.
+3. Follow the wizard (**Hardware Scan → Install Folder → Finish**).
+4. Open **ReiyoDubber Studio** from your Desktop or Start Menu.
 
 ### Step 2: Activate Your License Key
-1. On first launch, paste your official **Activation Key** (e.g., `RYO-XXXX-XXXX-XXXX`).
-2. You can switch **English / ភាសាខ្មែរ (Khmer)** and **Light / Dark Mode** directly from the top-right circle buttons on the activation screen.
+1. Paste your official **Activation Key** (`1-Day Test`, `7-Day Trial`, `Monthly`, or `Lifetime`).
+2. Switch **English / ភាសាខ្មែរ (Khmer)** and **Light / Dark Mode** directly from the top-right circle buttons on the activation screen.
 
-### Step 3: Connect Google Account in REIYO RouterPool *(Zero API Keys Needed!)*
-1. Click the **RouterPool** button in the top bar (or open **Settings → Transcribe Setting**).
-2. Click **Continue with Google** (supports both **Free** and **Pro** Gmail accounts — you can add multiple Gmail accounts for faster parallel transcription!).
-3. Sign in inside the Chrome/Edge browser window that opens. Once signed in, the session syncs automatically to **Ready**!
+### Step 3: Sign In to REIYO RouterPool *(Zero API Keys Required)*
+1. Click **RouterPool** in the top bar (or open **Settings → Transcribe Setting**).
+2. Click **Continue with Google** (supports **Free** and **Pro** Gmail accounts, and allows multiple accounts in rotation for higher speed and reliability).
+3. Sign in inside the Chrome/Edge window that opens. Your session syncs automatically to **Ready** and supports Gemini 1.0 through Gemini 4 models.
 
 ---
 
-## 🎬 Complete Studio Workflow Guide
+## Complete Studio Workflow Guide
 
-### 1. Load Your Video(s)
-- **Single Video / Audio:** Click **Load Media** in **Workspace Tools** (or drag & drop onto the stage).
-- **Multiple Episodes / Folder:** Click **Upload Folder** to load all episodes as separate bottom taskbar tabs (or merge them).
-- **Switch Pages Anytime:** Even while **Isolate Voice**, **Transcribe**, or **Generate Dub** is running on Page 1, you can freely switch to Page 2, edit `.srt` cues, or adjust overlays without waiting.
+### 1. Load & Organize Multiple Videos
+- **Single Video / Audio:** Click **Load Media** in **Workspace Tools** or drag & drop directly onto the stage.
+- **Multiple Episodes / Folder:** Click **Upload Folder** to open each episode as its own bottom taskbar sheet tab, or choose **Merge** to combine clips cleanly with exact timestamp normalization.
+- **True Multi-Page Multitasking:** While Page 1 runs **Isolate Voice**, **Transcribe**, or **Generate Dub**, switch to Page 2 to edit `.srt` cues, style overlays, or prepare another episode with zero interference — or run **Isolate Voice**, **Generate Dub**, and **AI Auto Lip-Sync** concurrently on the same page.
 
-### 2. Choose Your Automation Pipeline
-Right-click the **Full Dub / Run All** button in the Timeline Editor to pick your mode:
+### 2. One-Click Automation Pipelines
+Right-click the automation button in the **Timeline Editor** to choose your workflow:
 
-| Mode | What It Does Automatically |
+| Pipeline Mode | What It Runs Automatically |
 | :--- | :--- |
-| **Transcribe** | Extracts video-locked audio, detects exact speech timestamps, identifies **Male / Female** speakers, and translates to your target language via Gemini Web RouterPool. |
-| **Run All** | Runs **Transcribe → Translate** sequentially across every loaded video page. |
-| **Full Dub** | Runs the complete movie-dubbing pipeline across every page: **Transcribe → Translate → Isolate Voice (50% BGM Volume) → Generate AI Dub (Piseth & Sreymom)** → optional **Auto-Save MP4** directly into your chosen PC folder! |
+| **Transcribe** | Extracts video-locked audio, detects accurate speech timestamps, identifies **Male / Female** speakers, and translates to your target language via Gemini Web RouterPool. |
+| **Run All** | Runs **Transcribe → Translate** sequentially across every loaded page. |
+| **Full Dub** | Runs the full production pipeline across every page: **Transcribe → Translate → Isolate Voice (50% BGM Volume) → Generate AI Dub (Piseth & Sreymom)** → optional **Auto-Save MP4** straight into your chosen folder. |
 
-### 3. Fast Parallel AI Voice Dubbing (Piseth & Sreymom)
-- **Male / Female Voices:** Automatically matches Male cues to **Piseth** (`km-KH-PisethNeural`) and Female cues to **Sreymom** (`km-KH-SreymomNeural`).
-- **Scrollable Threads Selector (`1T – 12T`):** Open **Settings → AI Voice** and hover over the **AI Voice Parallel Threads (Piseth & Sreymom)** card — **scroll your mouse wheel (`↕`)** or click to pick parallel generation threads (`1T, 2T, 3T, 4T, 6T, 8T, 10T, 12T`).
-  - *Recommended:* **`4T–6T`** on Core i5 PCs, **`8T–12T`** on fast internet & multi-core CPUs.
-- **Audio Effects:** Add Studio Vocal Reverb per cue (or multi-select cues with `Ctrl+Click`) and enable **Auto-Duck BGM** in the timeline.
+### 3. AI Voice Dubbing (`Piseth`, `Sreymom` & `VoxCPM` Voice Clone)
+- **Khmer Neural Voices:** Automatically maps Male lines to **Piseth** (`km-KH-PisethNeural`) and Female lines to **Sreymom** (`km-KH-SreymomNeural`) with accurate speaking-rate sync and **AI Auto Lip-Sync**.
+- **VoxCPM Voice Cloning:** Clone custom reference voices directly inside the voice studio for unique narrator or character dubbing.
+- **Scrollable Parallel Threads (`1T – 12T`):** Open **Settings → AI Voice** and scroll (`↕`) or click on the **AI Voice Parallel Threads** control (`1T, 2T, 3T, 4T, 6T, 8T, 10T, 12T`) to tune generation speed for your PC and internet connection.
+  - *Recommended:* **`4T–6T`** on Core i5 PCs, **`8T–12T`** on multi-core CPUs.
+- **Studio Audio Mixing:** Apply vocal reverb per cue (or multi-select cues with `Ctrl+Click`) and enable **Auto-Duck BGM** in the timeline.
 
-### 4. Neural Vocal Isolation (`Isolate Voice`)
-- Click **Isolate Voice** to cleanly strip original spoken dialogue while keeping background music & sound effects.
-- **Right-click Isolate Voice** to choose exact stem modes:
+### 4. Offline Neural Vocal Isolation (`Isolate Voice`)
+- Cleanly removes original spoken vocals while preserving background music and sound effects using local ONNX neural separation (`UVR-MDX-NET`).
+- **Right-click Isolate Voice** to select exact stem output:
   - **Music + SFX (No Vocals)** *(default for movie dubbing)*
-  - **SFX Only** *(keeps footsteps, impacts, doors, action SFX while removing vocals & music)*
+  - **SFX Only** *(keeps footsteps, doors, impacts, and ambient SFX while stripping vocals & music)*
   - **Music Only (BGM)**
   - **Vocals Only**
 
-### 5. Interactive Video Crop, Top-Right Logo Watermark & 68 CapCut/Premiere Templates
-- **Interactive On-Stage Video Crop:** Right after uploading any video, click the **Crop** icon above the Video Display to drag all **8 corner/edge handles** (or drag inside to reposition) with a live Rule-of-Thirds grid, quick crop presets (`21:9`, `16:9`, `1:1`, `9:16`), **Reset**, and **1:1 pixel-accurate FFmpeg export**.
-- **Top-Right ReiyoDubber Logo Watermark (ON/OFF):** Toggle the frosted **ReiyoDubber Studio** logo watermark at the top-right corner of the video anytime using the **Watermark** button above the Video Display OR inside **Export Studio** (`ReiyoDubber Logo Watermark`) — synced 1:1 between preview and exported MP4.
-- **68 Built-in Templates + Native 60fps Silky-Smooth Scroll Export:** Open the **Text (`T`)** inspector to browse **68 CapCut & Adobe Premiere Pro** styles (Promo Tickers with true frame-locked 30/60fps hardware-composited endless `Scroll ←` / `Scroll →` / `Scroll ↑` with zero stutter or Khmer vowel clipping on any video length, Khmer Drama, Premiere Lower-Thirds, Cinema, Neon, Festive, Badges).
-  - Toggle **Keep Text** to preserve your own wording while switching templates.
-  - Toggle **Keep Size** to preserve your custom resized font size & X/Y position.
-  - Drag any corner handle directly on the video stage to resize freely (`6px – 160px`) with a live `px · °` HUD.
-- **Multiple Texts & Logos:** Click **`+`** on the `TXT` or `LGO` timeline track (or inside the inspector) to add multiple layers.
-- **Click-Out Cancel:** Click any empty workspace area to cleanly deselect active text, subtitles, or timeline clips.
+### 5. Templates, Badge Tickers, Freestyle Text, Karaoke, Crop & Watermark
+- **80 CapCut & Premiere Templates + Custom Badge Ticker Designer:**
+  - Open the **Text (`T`)** inspector to pick from 80 styles — including **12 Broadcast Badge Tickers** with pinned badges and native 60fps endless scrolling (`Scroll ←`, `Scroll →`, `Scroll ↑`) with zero stutter and clean Khmer vowel rendering.
+  - Customize badge label, colors, border, width, corner radius, and speed, then save your custom design under **My Templates**.
+  - Use **Keep Text** and **Keep Size** toggles to swap styles without losing your copy or layout.
+- **Freestyle Per-Word Styling:** Select any word or sentence inside the Text Content box to change **only that selection's** color, font family, bold, or italic (1:1 in preview & export).
+- **Word-Pop Karaoke Subtitles:** Smooth word-by-word Khmer & English highlighting with spring pop animations (`Karaoke Pop`, `Karaoke Highlight`, and more) plus rich Khmer & English font collections.
+- **Multiple Text & Logo Layers:** Click **`+`** on the `TXT` or `LGO` track (or inspector) to stack multiple text overlays and logos.
+- **Interactive 8-Handle Video Crop:** Click the **Crop** button above the Video Display to drag any corner/edge handle with a live Rule-of-Thirds grid, quick aspect presets (`21:9`, `16:9`, `1:1`, `9:16`), and 1:1 pixel-accurate FFmpeg export.
+- **Top-Right Logo Watermark (ON/OFF):** Toggle the **ReiyoDubber Studio** top-right logo watermark directly above the Video Display or inside **Export Studio**.
+- **Click-Out Cancel:** Click any empty area to cleanly deselect active text, subtitles, or timeline clips.
 
-### 6. Fast Hardware-Accelerated Export
-1. Click **Export** to open the Pro Export Studio.
-2. Choose your export mode:
-   - **Current Video** (export active page)
-   - **Separate Videos** (batch export every page as individual `.mp4` files into your folder)
-   - **Merge All Videos** (combine multiple pages into one continuous movie `.mp4`)
-3. Choose resolution, aspect ratio (`9:16`, `16:9`, `1:1`, `4:5`, `21:9`), and enjoy automatic GPU acceleration (**Intel QSV / NVIDIA NVENC / AMD AMF**) with live **0%–100%** progress.
+### 6. Fast GPU-Accelerated Export
+1. Click **Export** to open **Pro Export Studio**.
+2. Choose your export scope:
+   - **Current Video** — export the active page
+   - **Separate Videos** — batch export every page as individual `.mp4` files
+   - **Merge All Videos** — stitch multiple pages into one seamless `.mp4` movie
+3. Select aspect ratio (`9:16`, `16:9`, `1:1`, `4:5`, `21:9`), quality, and automatic hardware acceleration (**Intel QSV / NVIDIA NVENC / AMD AMF**) with live **0%–100%** progress, FPS, and ETA.
 
-### 7. Save & Re-Open Projects (`.reiyo`)
-- Press **`Ctrl+S`** (or click **Save**) to save your full project as a native **`.reiyo`** file with the custom **ReiyoDubber Studio** icon. Double-click any `.reiyo` file in Windows Explorer to reopen your project immediately.
+### 7. Native `.reiyo` Project Files
+- Press **`Ctrl+S`** (or click **Save**) to save your full multi-page workspace as a `.reiyo` project file with the official **ReiyoDubber Studio** icon. Double-click any `.reiyo` file in Windows Explorer to reopen it directly.
 
 ---
 
-## 🔄 How to Update ReiyoDubber Studio (No Uninstall Needed!)
+## How to Update Inside the App (No Uninstall Needed)
 
-ReiyoDubber Studio includes a built-in **Software Update Center** connected directly to this repository:
+ReiyoDubber Studio includes a built-in **Software Update Center** connected directly to GitHub Releases:
 
 1. Open **Settings → About**.
 2. Click **Check for Updates**.
-3. The **Software Update Center** opens, showing your current version, the latest version on GitHub, and **"What's New"** release notes.
+3. Review the latest version number and **"What's New"** release notes.
 4. Click **Download & Update**:
-   - Watch live **0%–100%** download progress (`MB`, `MB/s`, `ETA`) + automatic **SHA-256 verification**.
-   - Once verified at **100%**, the app automatically installs the new version silently in-place and **restarts directly into the new version**!
-5. **100% Safe Upgrade:** Your Activation Key, signed-in Google RouterPool accounts, custom templates, pronunciation rules, and studio settings are **never erased**.
+   - Live **0%–100%** progress (`MB`, `MB/s`, `ETA`) + automatic **SHA-256 verification**.
+   - Once verified, the app automatically closes cleanly, displays the live **Upgrading ReiyoDubber Studio PRO** progress splash (`Step 1/3` → `Step 3/3`), installs the update in-place, and **restarts directly into the new version**.
+5. **Your Data Stays 100% Safe:** Your Activation Key, signed-in Google RouterPool accounts, saved **My Templates**, pronunciation rules, and studio preferences are never erased.
 
 ---
 
-## 🛠️ Support & Official Contact
+## Support & Official Contact
 
 - **Official Developer & Admin:** Reiyo (`@reiyoxx9698`)
-- **Latest Downloads & Releases:** [github.com/reiyo-channa1712/reiyodubber-studio-updates/releases](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases)
-- **Built-in Help:** Open **Settings → Contact & Support** inside the app for direct Telegram contact & 1-click PC Diagnostic Tickets.
+- **Latest Releases & Downloads:** [github.com/reiyo-channa1712/reiyodubber-studio-updates/releases](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases)
+- **In-App Support:** Open **Settings → Contact & Support** inside ReiyoDubber Studio for direct Telegram support and 1-click PC diagnostic reports.
 
 ---
 
