@@ -19,31 +19,35 @@ Translate • Transcribe • Dub • Render
 
 ## What's New in `v1.4.0 PRO`
 
-- **Direct Synced MP4 Upload to Gemini Web RouterPool, Exact Master Prompt & Mandatory CAM++ Voice Detection:**
+- **Direct Gemini Master Prompt Transcribe & Audible Voice Detection (`Gemini Web RouterPool`):**
   - Uploads compact synced `video/mp4` directly to your signed-in **Gemini Web RouterPool** accounts (videos up to 2.5 minutes send as 1 unsplit clip with zero chunk drift; longer videos split cleanly on silence pauses in parallel) so Gemini sees every burned-in subtitle, sign, and character banner alongside continuous synced audio.
-  - Runs the full **Gemini Master Prompt** across **Transcribe**, **Translate**, **Read Screen OCR**, **Run All**, and **Auto Dub**, followed by **Concise Subtitle Cue Auto-Splitting**, **10ms WAV Vocal Onset Locking**, **CAM++ + ECAPA-TDNN + Acoustic F0** cooperative speaker detection with **Video-Wide Unanimous Speaker Guard** (eliminates false female flips on all-male videos), and strict non-overlapping Section 8 QC with automatic zero-CJK cleanup.
+  - **Detect Voice** and **Transcribe** now follow **GEMINI MASTER PROMPT Section 2** directly via Gemini audio+video analysis for audible speaker gender classification (`Piseth` Male / `Sreymom` Female), preventing BGM harmonics or pitch noise from misclassifying male speakers as female.
+  - Runs across **Transcribe**, **Translate**, **Read Screen OCR**, **Run All**, and **Auto Dub** with **Concise Subtitle Cue Auto-Splitting**, **10ms WAV Vocal Onset Locking**, strict non-overlapping Section 8 QC, automatic zero-CJK cleanup, and **automatic removal of original source text** once translated so only clean translated lines remain.
 - **34,177-Word Built-in Khmer Pronunciation & Linguistics Engine (All Voices):**
   - Bundled `34,177`-entry Khmer pronunciation lexicon (`28,912` Khmer morpheme compounds, special readings, royal *Reachasap* vocabulary, and idioms + `5,265` English, tech, brand, city, unit, and episode spoken Khmer phonetics) plus canonical Khmer Unicode ordering and safe `ៗ` reduplication expansion.
   - Applied automatically across **Piseth**, **Sreymom**, **VoxCPM2**, preview speech, and full dubbing while preserving **100% pure original Piseth & Sreymom voice tone** (native Edge Neural pitch/rate with single-pass pitch-preserving `atempo`).
+- **Upgraded Timeline Editor (`V1`, `T1`, `A1` Compact Stack + Show/Hide Extra Tracks):**
+  - Enlarged **`T1`** (`54px`) and **`A1`** (`58px`) track heights to match **`V1`**'s compact studio presence, with taller `44px` AI Dub waveforms and `48px` reference dialogue waveforms.
+  - Locks **`V1`, `T1`, and `A1`** as the always-visible default 3 tracks, while adding a 1-click **Show / Hide Extra Tracks** toggle inside the `TIMECODE` header (plus a slim collapsible summary bar underneath `A1`) whenever you add **BGM**, **Text**, **Logo**, **Effects**, or **Blur** tracks.
+  - Widened the **Translate Language** selector (`236px`) with an exact-fit glass popup, equal-width `320px` **Zoom Track** & **Reverb** controls, and balanced Row-2 controls (`Sync END`, `Auto Fit`, `Ducking`, `Read Screen`, `Auto Dub / បញ្ចូលសំឡេង`).
+- **Executive Subtitle Cue Table, Precision Speed Fader & Fitted Glass Popups:**
+  - Clean translated-only **Subtitle Cue** grid in pure Antigravity Dark (`#131314` / `#18191b`) & Studio Light modes with straight top-to-bottom and left-to-right column alignment, **`Re-Dub`** pill aligned neatly inside `AUDIO STATUS`, wider `206px` **Voice Profile** selector, wider `162px` Male (`Piseth`) & Female (`Sreymom`) Subtitle Studio header buttons, and crisp single-line edge-to-edge fitted glass menus.
+  - Redesigned **Studio Speed Fader** featuring a `1.0x` center-detent calibration notch, illuminated gradient track, sculpted `13px` studio thumb, and bordered monospace readout pill (`0.5x - 2.0x`).
+  - Split-chamber **Obsidian Precision Mastering** Transcribe progress console (116px orbital dial + 32-needle waveform oscilloscope + 4-stage pipeline rail) and architectural **Square-Grid Video Preview Surround**.
+- **Cinema-Ticket Bottom Pages Bar & Brand-New `Apply Pages` Sync Command Deck:**
+  - Sculpted **Studio Boarding-Pass Ticket** page tabs with side punch-notches, perforated tear seams, numbered gradient stubs (`P01`, `P02`...), glowing status pips, and crisp red `x` close buttons, with the **`>`** navigator positioned directly in front of the upgraded **`Apply Pages`** button.
+  - Completely redesigned **`Apply Pages` Sync Command Deck** featuring a live sync flow strip (`P01 -> 5/5 -> N Target`), ticket-style source template pills, icon toggle-switch cards for all 5 channels (`Blur`, `Logo`, `Effects`, `Text`, `Subtitle Style`), live sync meter with `Select All` / `Unsynced` / `Clear`, and clickable ticket-style destination page cards with 1-click `Open` navigation.
 - **3-Tier Turbo Multi-Video Merge (2+ Videos):**
   - Parallel 3-clip staging and parallel `ffprobe` inspection with **Tier 1 Direct Lossless Concat Copy**, **Tier 2 Lossless MPEG-TS Timebase-Normalizing Stream Copy** (instant ~1s lossless merge even when MP4 container timebases differ, with strict duration verification), and **Tier 3 GPU-Accelerated Fallback** (`Intel QSV` / `NVIDIA NVENC` / `AMD AMF`).
-- **Obsidian Precision Mastering Transcribe Console & Upgraded Subtitle Studio:**
-  - Split-chamber **Obsidian Precision Mastering** Transcribe progress console featuring a 116px orbital SVG progress dial, 32-needle studio mastering waveform oscilloscope, connected 4-stage pipeline rail, and hardware telemetry footer.
-  - Clean **Subtitle Studio** cue table in pure Antigravity Dark (`#131314` / `#18191b`) & Studio Light modes with `#` cue numbering, borderless **Voice Profile** synced directly to Subtitle Studio's Default Male (`Piseth`) and Default Female (`Sreymom`) selectors with exact button-width popups, borderless drag/scroll **Speed** rail, and **Square-Grid Video Preview Surround**.
-  - Balanced Timeline Row-2 action spacing (`Sync END`, `Auto Fit`, `Ducking`, `Read Screen`, `Auto Dub / បញ្ចូលសំឡេង`) alongside equal-width `320px` **Zoom Track** & **Reverb** controls.
 - **Cinema Intro, Outro, Sponsor Video (Green-Screen Chroma Key) & Movie Hook Cut Studio:**
   - Dedicated **Sponsor Ad & Green-Screen Video** tab with exact `Min : Sec` placement, clip trim, audio volume (`0% - 150%`), live real-time canvas chroma-key preview, and FFmpeg broadcast `chromakey` transparency removal or full Mid-Roll Insert Cut.
   - **Movie Hook Highlight Cut** (`Min : Sec` teaser prepended before Intro) and non-destructive **Main Movie Head/Tail Trim**.
-- **Save-on-Close Project Guard & Redesigned Reset Workspace Modal:**
-  - Intercepts window close (`Topbar X`, `Alt+F4`, or Windows Taskbar close) whenever project work is loaded, showing a live workspace inventory (Pages, Videos, Subtitles, AI Dubs, Overlays) with **Save `.reiyo` & Close**, **Close Without Saving**, and **Cancel**.
-  - Matching **Reset Workspace Modal** displaying active workspace contents with a 1-click **Save `.reiyo` Backup** option before resetting.
+- **Executive Save-on-Close Project Guard & Reset Workspace Dialogs:**
+  - Intercepts window close (`Topbar X`, `Alt+F4`, or Windows Taskbar close) whenever project work is loaded, showing an executive 5-card live inventory dashboard (Pages, Videos, Subtitles, AI Dubs, Overlays), safety notice strip, and icon-paired actions (**Save `.reiyo` & Close**, **Close Without Saving**, **Cancel**).
+  - Matching executive **Reset Workspace Modal** displaying active workspace contents with a 1-click **Save `.reiyo` Backup** option before resetting.
 - **Hollywood & Anime Seasonal Celebration Overlays + Full-Bleed Desktop & Taskbar Icon:**
-  - Four live 60fps Canvas celebration shows with instant **Preview** test buttons inside **Settings -> Theme Studio** and an in-overlay 4-show switcher: **New Year 2027 Hollywood Pyrotechnics**, **Hollywood Christmas** (Aurora Borealis, full moon, flying Santa sleigh & reindeer, 3-depth snow), **Real 5-Tower Hand-Drawn Anime Angkor Wat** (sky lanterns, sugar palms, god-rays, mirrored lotus pond), and **Imperial Chinese New Year 2027** (swaying silk lanterns, golden dragon ribbon, fireworks, red envelopes).
-  - Upgraded **Full-Bleed Desktop & Taskbar App Icon** (`96.8%` fill multi-resolution `.ico`) for crisp visibility across Windows Desktop and Taskbar, plus 6 circular multi-color jewel-tone Topbar utility buttons.
-- **Executive Gemini Web RouterPool, Pro Audio Mixer & Core i5 Smooth Performance:**
-  - Per-Gmail daily **Token & Credit Quota** meters with automatic Near-Limit / Limit-Reached alerts, default-closed Add Gmail panel, persistent Hide Pool state, and Gemini 1.0 - 4 model support via Chrome/Edge Sign-In.
-  - **Pro Studio Audio Mixer** with 1-click mixing presets, precision dB scales, live Broadcast VU meter, 5 Voice Clarity EQ profiles, Sidechain BGM Ducking, and `-14 LUFS` loudness mastering.
-  - **Auto Fit Strength (`Weak` / `Medium` / `Strong`)** and Broadcast Pro **AI Auto-Fit Lip-Sync Studio**.
+  - Four live 60fps Canvas celebration shows with instant **Preview** test buttons inside **Settings -> Theme Studio** and an in-overlay 4-show switcher: **New Year 2027 Hollywood Pyrotechnics**, **Hollywood Christmas**, **Real 5-Tower Hand-Drawn Anime Angkor Wat**, and **Imperial Chinese New Year 2027**.
+  - Upgraded **Full-Bleed Desktop & Taskbar App Icon** (`96.8%` fill multi-resolution `.ico`), executive **Gemini Web RouterPool** with per-Gmail daily token/credit quota meters, **Pro Studio Audio Mixer** (`-14 LUFS` mastering), **Auto Fit Strength (`Weak` / `Medium` / `Strong`)**, and Broadcast Pro **AI Auto-Fit Lip-Sync Studio**.
 
 ---
 
@@ -84,9 +88,10 @@ Translate • Transcribe • Dub • Render
 
 ## Complete Studio Workflow Guide
 
-### 1. Load, Merge & Multitask Across Multiple Videos
+### 1. Load, Merge & Multitask Across Multiple Ticket Pages
 - **Single Video / Audio:** Click **Load Media** in **Workspace Tools** or drag & drop directly onto the stage.
-- **Multiple Episodes / Folder:** Click **Upload Folder** to open each episode as its own bottom taskbar tab (navigate cleanly with **`<`** on the left and **`>`** on the far right), or choose **Merge** to combine 2+ videos instantaneously via our 3-Tier Lossless / GPU Merge Pipeline with exact duration verification.
+- **Multiple Episodes / Folder:** Click **Upload Folder** to open each episode as its own cinema-ticket tab in the bottom taskbar (navigate cleanly with **`<`** on the left and **`>`** directly in front of **`Apply Pages`** on the right), or choose **Merge** to combine 2+ videos instantaneously via the 3-Tier Lossless / GPU Merge Pipeline.
+- **Sync Styles Across Pages:** Click **`Apply Pages`** to open the **Studio Sync Command Deck** and copy your Logo, Privacy Blur, Effects, Text Layers, and Subtitle Style from any template ticket to all selected pages in 1 click without touching each page's video or subtitle script.
 - **True Multi-Page Multitasking:** While Page 1 runs **Isolate Voice**, **Transcribe**, or **Generate Dub**, switch to Page 2 to edit `.srt` cues, style overlays, or prepare another episode with zero interference — or run **Isolate Voice**, **Generate Dub**, and **AI Auto Lip-Sync** concurrently.
 
 ### 2. One-Click Automation Pipelines & Auto Fit Control
@@ -94,7 +99,7 @@ Right-click **Auto Dub** in the **Timeline Editor** to select your batch workflo
 
 | Pipeline Mode | What It Runs Automatically |
 | :--- | :--- |
-| **Run All** | Runs **Synced MP4 Transcribe -> Khmer Translate -> CAM++ Voice Detection** across every loaded video page with concise cue pacing and 10ms WAV onset sync. |
+| **Run All** | Runs **Synced MP4 Transcribe -> Khmer Translate -> Gemini Audible Voice Detection** across every loaded video page with concise cue pacing, clean translated-only rows, and 10ms WAV onset sync. |
 | **Auto Dub** | Runs the complete production pipeline across every page: **Transcribe -> Translate -> Isolate Voice (50% BGM Volume) -> Generate AI Dub (Piseth & Sreymom) -> AI Auto Lip-Sync** -> optional **Auto-Save MP4** directly into your chosen folder. |
 
 Right-click **Auto Fit** (between **Sync END** and **Ducking** on Timeline Row 2) to tune phrasing & dubbing speed:
@@ -116,7 +121,8 @@ Right-click **Auto Fit** (between **Sync END** and **Ducking** on Timeline Row 2
 - Removes original spoken vocals cleanly while preserving background music and sound effects using local ONNX neural separation (`UVR-MDX-NET`).
 - **Right-click Isolate Voice** to select stem output: **Music + SFX (No Vocals)**, **SFX Only**, **Music Only (BGM)**, or **Vocals Only**.
 
-### 5. Templates, Sponsor Ads, Hook Cuts, Karaoke, Crop & Watermark
+### 5. Timeline Tracks, Templates, Sponsor Ads, Hook Cuts, Crop & Watermark
+- **Clean Core Tracks + Collapsible Extra Layers:** **`V1`**, **`T1`**, and **`A1`** stay pinned by default at balanced compact studio heights (`68px` / `54px` / `58px`); use the `TIMECODE` Layers toggle anytime to show or hide **BGM**, **Text**, **Logo**, **Effects**, and **Blur** tracks.
 - **80+ CapCut & Premiere Templates + Custom Badge Ticker Designer:** 60fps native FFmpeg endless scrolling (`Scroll Left`, `Scroll Right`, `Scroll Up`) with Khmer-safe ligature rendering, **Keep Text** / **Keep Size** toggles, and **My Templates** saving.
 - **Cinema Intro, Outro, Green-Screen Sponsor Ad & Movie Hook Cut:** Add timed sponsor clips (`Min : Sec`), chroma-key transparency overlays, opening hook teasers, and main movie head/tail trim.
 - **Freestyle Per-Word Styling, Word-Pop Karaoke Subtitles, Multi-Layer Logos/Text/Blur, 8-Handle Interactive Crop & Top-Right Logo Watermark Toggle.**
