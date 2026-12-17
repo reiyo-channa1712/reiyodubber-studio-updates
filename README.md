@@ -1,4 +1,4 @@
-# ReiyoDubber Studio PRO (`v1.3.5`)
+# ReiyoDubber Studio PRO (`v1.4.0`)
 
 **All-in-One Windows AI Movie Dubbing, Lip-Sync Subtitling, Vocal Isolation & Video Production Studio.**
 Translate • Transcribe • Dub • Render
@@ -11,32 +11,32 @@ Translate • Transcribe • Dub • Render
 
 ## Download Latest Installer
 
-**[Download ReiyoDubber Studio Setup v1.3.5 (Latest Release)](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)**
+**[Download ReiyoDubber Studio Setup v1.4.0 (Latest Release)](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)**
 
-> **100% All-in-One Installer:** FFmpeg, FFprobe, Offline Neural Vocal Isolation (`UVR-MDX-NET ONNX`), Embedded Local Backend Server, Khmer Neural TTS Engine (`Piseth` & `Sreymom`), and VoxCPM Voice Cloning support are bundled directly inside the installer — **no manual Node.js, Python, or FFmpeg setup required.**
+> **100% All-in-One Installer:** FFmpeg 9.0, FFprobe, Offline Neural Vocal Isolation (`UVR-MDX-NET ONNX`), Embedded Local Backend Server, and authentic Khmer Neural TTS Engine (`Piseth` Male & `Sreymom` Female) are bundled directly inside the installer — **no manual Node.js, Python, or FFmpeg setup required.**
 
 ---
 
-## What's New in `v1.3.5 PRO`
+## What's New in `v1.4.0 PRO`
 
-- **CapCut & Adobe Premiere Pro 1:1 Subtitle Layout & Export Engine:**
-  - Live Video Display preview and exported MP4 now share the **exact same balanced Canvas font-metric line-wrapping engine** (`subtitleLayout`), guaranteeing identical row counts, identical word breaks, and identical alignment across every aspect ratio (`9:16`, `16:9`, `1:1`, `4:5`, `21:9`) and resolution (`720p`, `1080p`, `4K`).
-  - **Zero Out-of-Row / Zero Clipped Text:** Symmetrical multi-line balancing eliminates ugly 1-word orphans, fixes Khmer vowel/coeng clipping, prevents any word from overflowing out of its row or box, and removes horizontal jitter on Karaoke Pill highlights.
-  - Exact overlay bounding-box measurement guarantees tall multi-line subtitles, thick strokes, shadows, and Karaoke Pop bounces are never cut off during FFmpeg compositing.
-- **80 CapCut & Adobe Premiere Pro Templates + Custom Broadcast Badge Ticker Designer:**
-  - Includes **12 Broadcast Badge Ticker templates** (customizable pinned left badge + pill/bar container + native 60fps silky-smooth scrolling text) + save/reuse your own presets in **My Templates**.
-- **CapCut / Premiere Freestyle Per-Word Color & Font Styling:**
-  - Highlight any specific word or phrase inside the Text Content box to customize **only that selection's** color, font family, bold, or italic — rendered 1:1 in preview and exported MP4.
-- **Silky-Smooth Khmer & English Word-Pop Karaoke Subtitles:**
-  - Upgraded Khmer word segmentation (`Intl.Segmenter`) with spring-animated **Karaoke Pop**, **Karaoke Gold**, and **Karaoke Pill** modes synced 1:1 between preview and export.
-- **True Multi-Page Job Isolation + Concurrent Same-Page Multitasking:**
-  - Page 1 and Page 2 run independently; run **Isolate Voice**, **Generate Dub**, and **AI Auto Lip-Sync** concurrently on the same page.
-- **Fixed Multi-Video Merge Duration Sync:**
-  - Eliminated timestamp/timebase drift when uploading and merging multiple videos so timecodes always match true duration.
-- **Hardened Bulletproof Auto-Restart Updater & Auto-Synced Installer Branding:**
-  - Cleanly closes all background processes, shows a live dark-glass upgrade progress splash (`Step 1/3` → `Step 2/3 (Xs)` → `Step 3/3`), automatically reopens the upgraded version, and reuses cached verified installers.
-  - Installer header banner, installer sidebar, uninstaller sidebar, and setup wizard pages stay 100% synced with the active release version automatically.
-- **Flexible License Tiers:** Supports **1-Day Test (24H)**, **7-Day Trial**, **Monthly**, and **Lifetime** activation keys.
+- **Zero-Crash FFmpeg Audio Extraction Engine (`-22 Invalid argument` Fixed):**
+  - Built a 3-tier fault-tolerant FFmpeg audio extractor (`-err_detect ignore_err -fflags +genpts+discardcorrupt`, pre-resampled filter ordering, filter-free fallback, and WAV header recovery) so real-world MP4 files never crash with `-22` during Transcribe, Isolate Voice, or Export.
+- **Gemini Master Prompt Integration Across Transcribe, Read Screen, Run All & Auto Dub:**
+  - Deep audio + visual scene transcription captures every short dialogue line, detects Male / Female voices accurately from audible speech, delivers natural drama-grade Khmer localization with proper honorifics and zero CJK leftovers, and separates Read-Screen OCR cleanly from spoken dialogue.
+  - **Auto Dub Pipeline:** Automatically runs **Transcribe → Translate → Isolate Voice (50% BGM volume) → Piseth & Sreymom Neural Dubbing → AI Auto Lip-Sync** alignment against your uploaded video.
+- **Google Gemini Web / Antigravity Dark Mode & Crisp Light Mode:**
+  - Refined neutral charcoal Dark Theme inspired by Google Gemini Web & Antigravity (`#131314` canvas, `#1e1f20` surfaces, `#282a2c` controls) plus crisp Porcelain Light Mode, locked cleanly to **90% Chrome scale**.
+  - **Chrome-Style Window Controls:** Clean flush top-right Minimize, Maximize/Restore, and Close controls with native Windows hover feedback.
+  - **Lean Zero-Lag Engine:** Removed legacy Voice Clone / VoxCPM2 modules and Topbar animal mascot packs for faster startup, lower RAM usage, and smoother Core i5 performance.
+- **Upgraded Workspace, Stage & Timeline Layout:**
+  - **SVG-Only Save / Open Pill** in the top bar.
+  - **Zero-Curve `9:16` Default Video Display:** Sharp `0px` frame corners locked to `9:16` default with seamless aspect ratio switching (`9:16`, `16:9`, `1:1`, `4:5`, `3:4`, `4:3`, `21:9`, `2.35:1`, `Original`) and vibrant full-color icons across every button and popover option above the stage.
+  - **Intro & Outro Moved to Workspace Tools** with **1-Click Cinema Studio Packs** (`Khmer Royal Gold`, `Cinema Epic`, `Neon Action`, `Clean Glass`), quick clip durations (`2.0s–5.0s`), and **Sync Branding** between Intro and Outro.
+  - **Detached Subtitle Studio Toolbar:** Lifted above the subtitle card with **1:1 square `+` and Delete** buttons, refined **Male / Female Default** buttons, sleek gently curved status chips (`Classic Dark`, `KHMER Kantumruy Pro`, `Overlay On`), and 1-click **Fix Overlaps**, **`-0.2s` / `+0.2s` Timing Shift**, and **Polish** controls.
+  - **Larger, Modern Timeline Editor:** Roomier timeline workspace with crisp gently curved buttons (`7px` radius), **Language-Only Translate Selector** placed beside **Reverb**, followed by **Cut**, **Razor**, **SVG-Only Delete**, and **Snap**, plus the renamed **Auto Dub** automation button.
+  - **Enhanced Final Render & Export:** Added **1:1 Native Master** and **Core i5 Turbo 720p** 1-click profiles plus a live **Export Pipeline Summary Strip** (`GPU / Core i5 CPU`, `LUFS -14dB`, `Cinema Intro/Outro`, `Watermark`).
+- **CapCut & Adobe Premiere Pro 1:1 Subtitle Layout, 80+ Templates & Multi-Page Isolation:**
+  - Balanced Canvas font-metric subtitle wrapping (`1:1` preview-to-MP4 match), 60fps native FFmpeg marquee tickers, per-word color/font freestyle styling, interactive 8-handle video crop, top-right watermark toggle, concurrent multi-page multitasking, and auto-restart in-app updates.
 
 ---
 
@@ -58,7 +58,7 @@ Translate • Transcribe • Dub • Render
 ## Step-by-Step Installation Guide
 
 ### Step 1: Download & Run Setup
-1. Open the **[Latest Release Page](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)** and download **`ReiyoDubber.Studio.Setup.1.3.5.exe`**.
+1. Open the **[Latest Release Page](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest)** and download **`ReiyoDubber.Studio.Setup.1.4.0.exe`**.
 2. Double-click the `.exe` file to start the Setup Wizard.
    - *If Windows Defender SmartScreen appears:* click **More info** → **Run anyway**.
 3. Follow the wizard (**Hardware Scan → Install Folder → Finish**).
@@ -83,19 +83,18 @@ Translate • Transcribe • Dub • Render
 - **True Multi-Page Multitasking:** While Page 1 runs **Isolate Voice**, **Transcribe**, or **Generate Dub**, switch to Page 2 to edit `.srt` cues, style overlays, or prepare another episode with zero interference — or run **Isolate Voice**, **Generate Dub**, and **AI Auto Lip-Sync** concurrently on the same page.
 
 ### 2. One-Click Automation Pipelines
-Right-click the automation button in the **Timeline Editor** to choose your workflow:
+Right-click the **Auto Dub** button in the **Timeline Editor** to choose your workflow:
 
 | Pipeline Mode | What It Runs Automatically |
 | :--- | :--- |
-| **Transcribe** | Extracts video-locked audio, detects accurate speech timestamps, identifies **Male / Female** speakers, and translates to your target language via Gemini Web RouterPool. |
-| **Run All** | Runs **Transcribe → Translate** sequentially across every loaded page. |
-| **Full Dub** | Runs the full production pipeline across every page: **Transcribe → Translate → Isolate Voice (50% BGM Volume) → Generate AI Dub (Piseth & Sreymom)** → optional **Auto-Save MP4** straight into your chosen folder. |
+| **Run All** | Runs **Transcribe → Translate** sequentially across every loaded video page with accurate timestamps and Male / Female detection. |
+| **Auto Dub** | Runs the full production pipeline across every page: **Transcribe → Translate → Isolate Voice (50% BGM Volume) → Generate AI Dub (Piseth & Sreymom) → AI Auto Lip-Sync** → optional **Auto-Save MP4** straight into your chosen folder. |
 
-### 3. AI Voice Dubbing (`Piseth`, `Sreymom` & `VoxCPM` Voice Clone)
-- **Khmer Neural Voices:** Automatically maps Male lines to **Piseth** (`km-KH-PisethNeural`) and Female lines to **Sreymom** (`km-KH-SreymomNeural`) with accurate speaking-rate sync and **AI Auto Lip-Sync**.
-- **VoxCPM Voice Cloning:** Clone custom reference voices directly inside the voice studio for unique narrator or character dubbing.
+### 3. Khmer Neural AI Voice Dubbing (`Piseth` & `Sreymom`)
+- **Official Khmer Neural Voices:** Automatically maps Male lines to **Piseth** (`km-KH-PisethNeural`) and Female lines to **Sreymom** (`km-KH-SreymomNeural`) with expressive per-cue emotion direction, accurate speaking-rate sync, and **AI Auto Lip-Sync** — zero Python required.
 - **Scrollable Parallel Threads (`1T – 12T`):** Open **Settings → AI Voice** and scroll (`↕`) or click on the **AI Voice Parallel Threads** control (`1T, 2T, 3T, 4T, 6T, 8T, 10T, 12T`) to tune generation speed for your PC and internet connection.
   - *Recommended:* **`4T–6T`** on Core i5 PCs, **`8T–12T`** on multi-core CPUs.
+- **Smart Khmer Pronunciation Lexicon:** Customize phonetic rules in **Settings → Pronounce** so names, numbers, dates, and complex Khmer terms sound 100% natural.
 - **Studio Audio Mixing:** Apply vocal reverb per cue (or multi-select cues with `Ctrl+Click`) and enable **Auto-Duck BGM** in the timeline.
 
 ### 4. Offline Neural Vocal Isolation (`Isolate Voice`)
@@ -111,23 +110,18 @@ Right-click the automation button in the **Timeline Editor** to choose your work
   - Open the **Text (`T`)** inspector to pick from 80 styles — including **12 Broadcast Badge Tickers** with pinned badges and native 60fps endless scrolling (`Scroll ←`, `Scroll →`, `Scroll ↑`) with zero stutter and clean Khmer vowel rendering.
   - Customize badge label, colors, border, width, corner radius, and speed, then save your custom design under **My Templates**.
   - Use **Keep Text** and **Keep Size** toggles to swap styles without losing your copy or layout.
-- **Freestyle Per-Word Styling:** Select any word or sentence inside the Text Content box to change **only that selection's** color, font family, bold, or italic (1:1 in preview & export).
+- **Freestyle Per-Word Styling:** Select any word or sentence inside the Text Content box to change **only that selection's** color, font family, bold, or italic (`1:1` in preview & export).
 - **Word-Pop Karaoke Subtitles:** Smooth word-by-word Khmer & English highlighting with spring pop animations (`Karaoke Pop`, `Karaoke Highlight`, and more) plus rich Khmer & English font collections.
-- **Multiple Text & Logo Layers:** Click **`+`** on the `TXT` or `LGO` track (or inspector) to stack multiple text overlays and logos.
-- **Interactive 8-Handle Video Crop:** Click the **Crop** button above the Video Display to drag any corner/edge handle with a live Rule-of-Thirds grid, quick aspect presets (`21:9`, `16:9`, `1:1`, `9:16`), and 1:1 pixel-accurate FFmpeg export.
-- **Top-Right Logo Watermark (ON/OFF):** Toggle the **ReiyoDubber Studio** top-right logo watermark directly above the Video Display or inside **Export Studio**.
-- **Click-Out Cancel:** Click any empty area to cleanly deselect active text, subtitles, or timeline clips.
+- **Cinema Intro & Outro Studio:** Open **Intro & Outro** in **Workspace Tools** for 1-click Cinema Studio Packs, transitions, sound stingers, and cross-page branding sync.
+- **Interactive 8-Handle Video Crop & Top-Right Logo Watermark:** Crop directly on the Video Display with a live Rule-of-Thirds grid and toggle the top-right ReiyoDubber Studio watermark ON/OFF anytime.
 
 ### 6. Fast GPU-Accelerated Export
-1. Click **Export** to open **Pro Export Studio**.
-2. Choose your export scope:
-   - **Current Video** — export the active page
-   - **Separate Videos** — batch export every page as individual `.mp4` files
-   - **Merge All Videos** — stitch multiple pages into one seamless `.mp4` movie
-3. Select aspect ratio (`9:16`, `16:9`, `1:1`, `4:5`, `21:9`), quality, and automatic hardware acceleration (**Intel QSV / NVIDIA NVENC / AMD AMF**) with live **0%–100%** progress, FPS, and ETA.
+1. Click **Final Render & Export** to open **Export Studio**.
+2. Pick a 1-click profile (**YouTube 1080p**, **4K UHD Master**, **TikTok / Reels 60fps**, **1:1 Native Master**, **Core i5 Turbo 720p**, or **MP3 320k Audio**).
+3. Choose your delivery scope (**Current Page**, **Separate Files**, or **Merge Into 1 Movie**) and render with automatic hardware acceleration (**Intel QSV / NVIDIA NVENC / AMD AMF**) and live **0%–100%** progress, FPS, and ETA.
 
 ### 7. Native `.reiyo` Project Files
-- Press **`Ctrl+S`** (or click **Save**) to save your full multi-page workspace as a `.reiyo` project file with the official **ReiyoDubber Studio** icon. Double-click any `.reiyo` file in Windows Explorer to reopen it directly.
+- Press **`Ctrl+S`** (or click the **Save** icon) to save your full multi-page workspace as a `.reiyo` project file with the official **ReiyoDubber Studio** icon. Double-click any `.reiyo` file in Windows Explorer to reopen it directly.
 
 ---
 
