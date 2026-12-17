@@ -30,7 +30,7 @@ Translate • Transcribe • Dub • Render
   - Upgraded `.anim-typewriter` to GPU-composited `clip-path` and added hardware-accelerated compositing across all text animations and transitions for zero stutter or layout jump.
 - **Flush Subtitle Studio Header & Equal-Width Timeline Action Row:**
   - Removed the floating outer box around the **Subtitle Studio** header so it aligns flush on the exact same `44px` top row as the **Video Preview** bar with full-width clean spacing.
-  - Locked **Sync END**, **Auto Fit**, **Ducking**, **Read Screen**, and **Auto Dub** to the exact same wider button width (`146px`) alongside equal-width `286px` **Zoom Track** & **Reverb** controls and a `196px` **Translate Language** selector.
+  - Locked **Sync END**, **Auto Fit**, **Ducking**, **Read Screen**, and **Auto Dub** to the exact same compact button width (`116px`) alongside equal-width `320px` **Zoom Track** & **Reverb** controls (with zero-overflow Room Preset dropdown & settings gear) and a `196px` **Translate Language** selector.
 - **Executive Gemini Web RouterPool with Per-Gmail Token & Credit Quota Alerts:**
   - Tracks daily **Token & Credit usage** per signed-in Google account (`Free`, `Pro`, and `Ultra` tiers) with a live progress meter inside each Gmail card and automatic **Near-Limit / Limit-Reached Alert Banners** when any account reaches 80%+ usage or rate limits.
   - Streamlined executive toolbar with landscape gently-curved buttons (`7px-8px` radius), **default-closed Add Gmail panel** (opens only when clicked), and **persistent Hide Pool memory** across reopening the Router.
