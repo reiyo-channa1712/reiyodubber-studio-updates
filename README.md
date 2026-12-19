@@ -1,7 +1,6 @@
-<img width="256" height="256" alt="icon" src=<p align="center">
-  <img src=""https://github.com/user-attachments/assets/a0347306-5240-44ae-b4ec-0414cb67f438" alt="ReiyoDubber Studio Logo" width="140" />
-</p> />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/a0347306-5240-44ae-b4ec-0414cb67f438" alt="ReiyoDubber Studio Logo" width="140" />
+</p>
 
 # ReiyoDubber Studio v1.4.1 PRO
 
