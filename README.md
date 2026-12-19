@@ -36,12 +36,13 @@ Translate. Transcribe. Dub. Style. Render.
 
 ### 1. Direct Gemini Web AI Pipeline & 5-Pass SRT QC
 - **1:1 Direct Gemini Web Master Pipeline**: Powers **Transcribe**, **Translate**, **Read Screen OCR**, **Run All**, and **Auto Dub** with zero-reencode MP4 upload, synchronized `HH:MM:SS,mmm` timestamps, and audio-primary speaker gender detection (`Male` / `Female`).
-- **Bundled 5-Pass Deterministic SRT QC (`SKILL.md` + `validate_srt.py`)**: Every transcription, translation, and Read Screen output passes automated 5-Pass quality control:
-  1. Structure and non-empty cue validation
-  2. Monotonic timestamp ordering, overlap cleanup, and readable duration bounds (`0.4s - 7.0s`)
-  3. Markdown stripping and prohibited untranslated foreign-script leak detection (CJK, Kana, Hangul, Thai, Lao, Vietnamese, Cyrillic, Arabic, Devanagari)
-  4. Unicode NFC normalization and Khmer `coeng` (`U+17D2`) cluster integrity verification
-  5. Subtitle readability checks (maximum 2 lines per cue)
+- **Bundled 5-Pass Deterministic SRT QC v2.0 (`SKILL.md` + `validate_srt.py --dub-mode --fix`)**: Every transcription, translation, and Read Screen output passes upgraded 5-Pass + Dubbing quality control with automatic repair:
+  1. Structure, non-empty cue validation, and automatic bracketed SFX/song stripping (`[music]`, `(laughs)`, `[applause]`)
+  2. Monotonic timestamp ordering, dub-mode 1-speaker-per-cue enforcement, `>= 80ms` speaker-turn gap checks, overlap cleanup, and readable duration bounds (`0.4s - 7.0s`)
+  3. Markdown stripping, TTS-friendly punctuation/number rules, and prohibited untranslated foreign-script leak detection (CJK, Kana, Hangul, Thai, Lao, Vietnamese, Myanmar/Burmese, Cyrillic, Arabic, Devanagari)
+  4. Unicode NFC normalization, zero-width space (`U+200B`) spam removal, and Khmer `coeng` (`U+17D2`) / vowel-before-coeng integrity auto-repair
+  5. Khmer Lip-Sync pacing guardrails (`<= 52` Khmer chars/line, `<= 18-22` CPS), Cast & Register consistency, anti-hallucination repetition-loop detection, and early-stop video coverage verification
+- **Automatic Sync End Across All 5 Subtitle Flows**: **Transcribe**, **Read Screen**, **Import SRT**, **Run All**, and **Auto Dub** automatically synchronize subtitle cue endings to adjacent cue boundaries and loaded video duration — plus one-click manual **Sync End** on the timeline to align cues, logos, text layers, and blur boxes cleanly.
 - **Live QC Inspector Badge in Subtitle Studio**: Displays a live `QC PASS` or `QC Issues` pill directly above the cue table. Click to inspect every flagged cue, jump directly to its timestamp, or resolve issues in one click with **Auto-Fix All**.
 - **Read Screen Studio (OCR)**: Dedicated burned-in subtitle scanner synchronized with your workspace video, featuring a visual Subtitle Focus ROI crop, preserved stereo audio, and automatic burned-in subtitle blur cover across single or multiple pages.
 
@@ -56,7 +57,7 @@ Translate. Transcribe. Dub. Style. Render.
 - **Piseth & Sreymom Original Neural Voices**: Authentic Khmer male (`Piseth`) and female (`Sreymom`) studio voices preserving original vocal tone and natural cadence.
 - **34,177-Word Khmer Pronunciation Engine**: Built-in phonetic dictionary and custom pronunciation rule manager for accurate reading of complex Khmer clusters, Pali-Sanskrit terms, numbers, time expressions, and movie dialogue.
 - **VoxCPM2 Voice Cloning**: Optional local CPU or remote GPU voice cloning with strict Male/Female profile routing that seamlessly integrates with Default Male and Default Female selectors.
-- **AI Auto LipSync Studio & Auto Fit**: Automatically adjusts cue playback speed (`Weak`, `Medium`, `Strong` right-click presets) to lock dubbed Khmer speech precisely onto original character timestamps.
+- **Auto Dub + AI Auto LipSync & Auto Fit**: One-click **Auto Dub** now automatically runs **AI Auto LipSync** before voice synthesis to condense fast Khmer lines (`Weak`, `Medium`, `Strong` presets), isolates original vocals at 50% BGM/SFX mix, synthesizes Piseth/Sreymom voices, resolves overlaps, and runs **Sync End** so dubbed audio and captions lock cleanly to original character timing without errors.
 - **Pro Studio Audio Mixer**: Dedicated bus volume controls (`V1` Original Media, `A1` AI Dub, `BGM` Music/SFX), live VU metering, broadcast loudness normalization (`LUFS`), studio reverb presets (`Studio Room`, `Cinema Hall`, `Vocal Plate`, `Ambient Stage`), and automatic BGM ducking.
 - **Neural Vocal Isolation (MDX / Demucs / Fast DSP)**: Remove spoken vocals cleanly while keeping original sound effects (SFX) and background music (`Music+SFX`, `SFX Only`, `Music Only`, `Vocals Only`), backed by corrupt-AAC safe media decoding.
 
@@ -108,7 +109,7 @@ Translate. Transcribe. Dub. Style. Render.
 3. **Isolate Vocals**: Click **Isolate Voice** to strip original dialogue while preserving movie SFX and background music cleanly.
 4. **Dub AI Voices**: Verify Default Male (**Piseth**) / Default Female (**Sreymom**) or enable **VoxCPM2**, then click **Generate**. Use **AI LipSync** or **Auto Fit** for tight timing sync.
 5. **Style & Composite**: Customize Khmer subtitle badges, add Logos / Images (**Load Image**), custom audio (**Load Voice**), **Ultra Key Greenscreen** sponsors with **Slide Up** & **In/Out** timing, **Channel Brand Packs**, and **Intro & Outro / Hook**.
-6. **Final Render**: Click **Final Render** to export crisp 1:1 MP4/MOV video (supports up to 60fps and hardware GPU encoding when available).
+6. **Final Render (Online & Offline · Hybrid CPU + GPU)**: Click **Final Render** to export crisp 1:1 MP4/MOV/WebM video (up to 60fps). Export runs 100% locally via bundled FFmpeg — works identically **with internet or completely offline** — with selectable **Hybrid CPU + GPU** (CPU filters + audio mixing combined with NVIDIA NVENC / Intel QSV / AMD AMF hardware video encoding and automatic safe CPU fallback), **GPU Hardware**, or **CPU Multi-Core** modes.
 
 ---
 
@@ -135,7 +136,7 @@ Translate. Transcribe. Dub. Style. Render.
 | **RAM** | 8 GB | 16 GB or higher |
 | **GPU** | Integrated Graphics | NVIDIA NVENC / AMD AMF / Intel QSV GPU for faster rendering |
 | **Storage** | 2 GB free disk space | 10 GB+ SSD free space for media & exports |
-| **Network** | Internet connection for Gemini Web AI & Edge Neural TTS | Broadband connection |
+| **Network** | Optional (required only for online Gemini Web AI & Edge TTS; Final Export, timeline editing & local tools work 100% offline) | Broadband connection for AI Transcribe/Dub |
 
 ---
 
@@ -168,9 +169,10 @@ Press **`?`** anytime inside ReiyoDubber Studio to view or customize all shortcu
 
 ### មុខងារសំខាន់ៗទាំងអស់
 
-1. **ប្រព័ន្ធ AI Transcribe, Translate, Read Screen & 5-Pass SRT QC**
+1. **ប្រព័ន្ធ AI Transcribe, Translate, Read Screen & 5-Pass SRT QC v2.0 + Sync End**
    - ភ្ជាប់ផ្ទាល់ 1:1 ជាមួយ Gemini Web សម្រាប់ **Transcribe**, **Translate**, **Read Screen OCR**, **Run All** និង **Auto Dub** ដោយកំណត់ម៉ោង (`HH:MM:SS,mmm`) និងបែងចែកសំឡេងប្រុស/ស្រីយ៉ាងត្រឹមត្រូវ។
-   - ភ្ជាប់មកជាមួយប្រព័ន្ធត្រួតពិនិត្យ **5-Pass SRT QC** (`SKILL.md` + `validate_srt.py`) ដើម្បីពិនិត្យជាន់ម៉ោង អក្សរខ្មែរ Unicode NFC (`ជើងអក្សរ coeng`) និងការពារកុំឱ្យសល់អក្សរបរទេស។
+   - ភ្ជាប់មកជាមួយ **5-Pass SRT QC v2.0** (`SKILL.md` + `validate_srt.py --dub-mode --fix`) ពិនិត្យជាន់ម៉ោង, កាត់ SFX `[music]`, ការពារអក្សរបរទេស (រួមទាំងវៀតណាម និងមីយ៉ាន់ម៉ា), លុប ZWSP, ពិនិត្យល្បឿន Lip-Sync ខ្មែរ, ការពារ AI និយាយដដែលៗ និងជួសជុលជើងអក្សរខ្មែរ (`coeng`) ដោយស្វ័យប្រវត្តិ។
+   - **Sync End ស្វ័យប្រវត្តិគ្រប់លំហូរទាំង 5**: ដំណើរការស្វ័យប្រវត្តិពេលចប់ **Transcribe**, **Read Screen**, **Import SRT**, **Run All** និង **Auto Dub** ឱ្យចុង Subtitle ត្រូវតាមរយៈពេលវីដេអូ 100%។
    - មានប៊ូតុង **QC PASS / Auto-Fix** នៅលើផ្ទាំង Subtitle Studio ដើម្បីចុចលោតទៅជួរមានបញ្ហា ឬកែស្វ័យប្រវត្តិដោយចុចតែម្តង។
 
 2. **Gemini Web Router Console (បំបែកគណនីស្វ័យប្រវត្តិ គ្មាន API Key)**
@@ -180,7 +182,8 @@ Press **`?`** anytime inside ReiyoDubber Studio to view or customize all shortcu
 3. **សំឡេង AI ខ្មែរ Piseth & Sreymom + VoxCPM2 + Audio Mixer**
    - សំឡេងប្រុស **ពិសិដ្ឋ (Piseth)** និងសំឡេងស្រី **ស្រីមុំ (Sreymom)** រក្សាទឹកដមដើម 100% ភ្ជាប់ជាមួយឃ្លាំងពាក្យបញ្ចេញសំឡេងខ្មែរជាង **34,177 ពាក្យ**។
    - គាំទ្រ **VoxCPM2** សម្រាប់ Clone សំឡេងផ្ទាល់ខ្លួនដោយបែងចែកប្រុស/ស្រីយ៉ាងច្បាស់លាស់។
-   - មាន **AI Auto LipSync**, **Auto Fit** (Weak/Medium/Strong), **Pro Studio Audio Mixer** (Reverb, Auto-Duck BGM, Loudness Normalization) និង **Neural Vocal Isolation** ដកសំឡេងនិយាយដោយរក្សាភ្លេង និង SFX ដើម។
+   - **Auto Dub ភ្ជាប់ជាមួយ AI Auto LipSync & Auto Fit**: បង្រួមប្រយោគខ្មែរដែលលឿនពេកដោយស្វ័យប្រវត្តិមុនបង្កើតសំឡេង (Weak/Medium/Strong) គ្មាន Error រួមជាមួយ **Pro Studio Audio Mixer** និង **Neural Vocal Isolation**។
+   - **Final Export (ដំណើរការទាំងមាន និងគ្មានអ៊ីនធឺណិត · Hybrid CPU + GPU)**: ប្រើ FFmpeg ក្នុងម៉ាស៊ីន 100% អាច Export បានគ្រប់ពេលទាំង Online និង Offline ដោយប្រើ **Hybrid CPU + GPU** (CPU + NVIDIA/Intel/AMD GPU ព្រមគ្នា និងប្តូរទៅ CPU ស្វ័យប្រវត្តិពេល GPU មិនគាំទ្រ)។
 
 4. **Ultra Key Greenscreen, Load Voice, Load Image & Cinema Studio**
    - **Greenscreen (Ultra Key)**: កាត់ផ្ទៃបៃតងវីដេអូ Sponsor និងរូបភាពបានស្អាតទាំងពេល Preview និង Export ជាមួយ Eyedropper និងប៊ូតុងបញ្ចូលវីដេអូផ្ទៃបៃតងដោយផ្ទាល់។
