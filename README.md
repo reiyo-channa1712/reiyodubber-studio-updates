@@ -1,5 +1,5 @@
-<img width="256" height="256" alt="icon" src="<p align="center">
-  <img src="PASTE_THE_URL_HERE" alt="ReiyoDubber Studio Logo" width="140" />
+<img width="256" height="256" alt="icon" src=<p align="center">
+  <img src=""https://github.com/user-attachments/assets/a0347306-5240-44ae-b4ec-0414cb67f438" alt="ReiyoDubber Studio Logo" width="140" />
 </p> />
 
 
