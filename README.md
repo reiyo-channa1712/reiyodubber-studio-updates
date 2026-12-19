@@ -1,3 +1,8 @@
+<img width="256" height="256" alt="icon" src="<p align="center">
+  <img src="PASTE_THE_URL_HERE" alt="ReiyoDubber Studio Logo" width="140" />
+</p> />
+
+
 # ReiyoDubber Studio v1.4.1 PRO
 
 **All-in-One Desktop AI Video Localization, Transcription, Khmer & Multilingual Voice Dubbing, Subtitle Design, and Hybrid CPU+GPU Cinema Rendering Studio for Windows.**
