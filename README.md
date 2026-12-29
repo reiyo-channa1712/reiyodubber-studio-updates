@@ -2,133 +2,118 @@
   <img src="https://github.com/user-attachments/assets/a0347306-5240-44ae-b4ec-0414cb67f438" alt="ReiyoDubber Studio Logo" width="140" />
 </p>
 
-# ReiyoDubber Studio v1.0.0
+# ReiyoDubber Studio v1.0.5
 
-**All-in-One Desktop AI Video Localization, Transcription, Khmer & Multilingual Voice Dubbing, Subtitle Design, and Hybrid CPU+GPU Cinema Rendering Studio for Windows.**
+**All-in-One Desktop AI Video Localization, Offline & Online Transcription, Khmer & Multilingual AI Voice Dubbing, Read Screen OCR, Multi-Track Timeline Editor, and Hybrid CPU+GPU Cinema Export Studio for Windows.**
 
-Translate · Transcribe · Dub · Style · Render
+Translate · Transcribe · Read Screen · Dub · Mix · Render
 
 ---
 
 ## Table of Contents
 
 1. [Overview](#overview)
-2. [Key Features](#key-features)
-   - [Direct Gemini Web AI Pipeline, Built-In 5-Pass SRT QC & Auto Sync End](#1-direct-gemini-web-ai-pipeline-built-in-5-pass-srt-qc--auto-sync-end)
-   - [Built-In Multi-Account REIYO RouterPool Console](#2-built-in-multi-account-reiyo-routerpool-console)
-   - [Khmer & Multilingual AI Voice Dubbing, Auto Fit & AI Auto LipSync](#3-khmer--multilingual-ai-voice-dubbing-auto-fit--ai-auto-lipsync)
-   - [Subtitle Studio & 8-Track Professional Timeline Editor](#4-subtitle-studio--8-track-professional-timeline-editor)
-   - [Online & Offline Final Export (Hybrid CPU + GPU)](#5-online--offline-final-export-hybrid-cpu--gpu)
-   - [Ultra Key Greenscreen, Effects & Cinema Studio](#6-ultra-key-greenscreen-effects--cinema-studio)
-   - [Multi-Page Batch Workflow (125+ Episodes) & Folder-Tab Pages Bar](#7-multi-page-batch-workflow-125-episodes--folder-tab-pages-bar)
-   - [5 Full-Workspace Themes, Clean Topbar & Security](#8-5-full-workspace-themes-clean-topbar--security)
-3. [Quick Start Workflow](#quick-start-workflow)
-4. [Installation & Automatic Updates](#installation--automatic-updates)
-5. [System Requirements](#system-requirements)
-6. [Keyboard Shortcuts](#keyboard-shortcuts)
-7. [Activation, Licensing & Support](#activation-licensing--support)
-8. [Khmer Documentation (ឯកសារណែនាំពេញលេញជាភាសាខ្មែរ)](#khmer-documentation-ឯកសារណែនាំពេញលេញជាភាសាខ្មែរ)
+2. [What's New in v1.0.5](#whats-new-in-v105)
+3. [Key Features](#key-features)
+   - [Strict Online & 100% Offline Local AI Engines](#1-strict-online--100-offline-local-ai-engines)
+   - [Read Screen Studio (Offline PP-OCRv4 & Cloud OCR)](#2-read-screen-studio-offline-pp-ocrv4--cloud-ocr)
+   - [Khmer AI Voice Dubbing, Zero-Cutoff Tail Engine & VoxCPM2](#3-khmer-ai-voice-dubbing-zero-cutoff-tail-engine--voxcpm2)
+   - [Subtitle Studio, Casting & Khmer Pronunciation Dictionary](#4-subtitle-studio-casting--khmer-pronunciation-dictionary)
+   - [Pro Multi-Track Timeline, Audio Waveforms, SFX & VU Meters](#5-pro-multi-track-timeline-audio-waveforms-sfx--vu-meters)
+   - [Video Stage Drawer, Greenscreen, Cinema Intro/Outro & Batch Export Presets](#6-video-stage-drawer-greenscreen-cinema-introoutro--batch-export-presets)
+   - [Movie-Ticket Multi-Page Bar, Crash Recovery & 5 Themes](#7-movie-ticket-multi-page-bar-crash-recovery--5-themes)
+4. [Quick Start Workflow](#quick-start-workflow)
+5. [Installation & Automatic Updates](#installation--automatic-updates)
+6. [System Requirements](#system-requirements)
+7. [Keyboard Shortcuts](#keyboard-shortcuts)
+8. [Activation & Support](#activation--support)
+9. [Khmer Documentation (ឯកសារណែនាំជាភាសាខ្មែរ)](#khmer-documentation-ឯកសារណែនាំជាភាសាខ្មែរ)
 
 ---
 
 ## Overview
 
-**ReiyoDubber Studio v1.0.0** is a native Windows desktop application crafted for movie recap creators, drama localizers, anime editors, documentary producers, and localization studios. It unifies direct Gemini Web multimodal transcription and translation, a clean multi-account failover router (**REIYO RouterPool**), authentic Khmer neural voices (**Piseth** and **Sreymom**), broadcast audio mixing, neural vocal isolation, Ultra Key greenscreen compositing, a CapCut/Premiere-grade 8-track timeline, and 1:1 Online & Offline Hybrid CPU+GPU FFmpeg rendering inside one sleek, modern workspace.
+**ReiyoDubber Studio v1.0.5** is a native Windows desktop studio built for movie recap creators, Asian drama localizers, anime editors, and Khmer dubbing teams. It combines **Online Cloud AI** (Google Gemini up to **Gemini 4 Helium** & CodeCraft API) and **100% Offline Local AI** (`faster-whisper` INT8, `SenseVoice`, `NLLB-200`, `Ollama`, and `RapidOCR PP-OCRv4`) with authentic Khmer neural voices (**Piseth** & **Sreymom**), **VoxCPM2** voice cloning, broadcast audio mixing, offline **MDX-Net** vocal isolation, a multi-track waveform timeline, and fast Hybrid CPU+GPU batch export in one unified workspace.
+
+---
+
+## What's New in v1.0.5
+
+- **Zero End-of-Voice Cut-Offs**: Redesigned PCM speech-edge trimming (`-44 dBFS` gate + `95ms` release tail + `45ms` digital silence guard), `70ms` WSOLA `atempo` tail padding, VoxCPM2 `105ms` release tail, and reverb-aware live preview & export mixing so soft Khmer final consonants are never clipped.
+- **Per-Cue ±50ms Lip-Sync Fine-Tuner**: Instant `−50ms` / `+50ms` nudge buttons (hold `Shift` for `±10ms`) directly on selected `A1` dub clips for frame-accurate mouth alignment without shifting clip duration.
+- **Batch Export Preset Profiles**: Built-in **TikTok / Reels 9:16 (`1080×1920`)**, **YouTube 16:9 (`1920×1080`)**, **Facebook Drama 4:5 (`1080×1350`)**, **4K UHD Master**, **Native Match**, and **Core i5 Turbo 720p** — plus **+ Save Profile** to persist your own custom series profiles automatically.
+- **Khmer Pronunciation Dictionary Import & Export (`.JSON` / `.CSV`)**: Back up and share character names and custom Khmer phonetic readings across episodes or PCs (with Excel UTF-8 BOM `.csv` support).
+- **Modern Waveforms & Timeline Precision**: Bold rounded `A1` clip waveforms with `V1` ghost waveform shadow, clean pixel-locked ruler, dedicated `SFX` (`S1`) track with 6 offline cinematic sound effects, and real L/R peak-hold VU meters with `0 dBFS` red `CLIP` indicator.
+- **Strict Online vs. Offline Engine Routing + Gemini 4 Helium**: Added **Gemini 4 Helium**, verified one-click offline local packs (`faster-whisper` + `NLLB-200` + `RapidOCR` + `Ollama`), and fixed **Read Screen → Apply to T1** and **AutoFit** single-cap pacing (`Weak ≤ 1.12×`, `Medium ≤ 1.24×`, `Strong ≤ 1.38×`).
+- **30-Second Atomic Crash Recovery & 1-Click All-Pages Dub/Export**: Automatic snapshot recovery (`Restore` / `Preview` / `Discard` + media relink) and multi-episode `EP01.mp4`–`EP20.mp4` export queue.
 
 ---
 
 ## Key Features
 
-### 1. Direct Gemini Web AI Pipeline, Built-In 5-Pass SRT QC & Auto Sync End
-- **Direct Gemini Web Multimodal AI Pipeline**: Powers **Transcribe**, **Translate**, **Read Screen OCR**, **Run All**, and **Auto Dub** via REIYO RouterPool with PTS-locked MP4 upload, speech onset/release `HH:MM:SS,mmm` timestamps (`+/-50ms`), duration-aware **Auto Fit** (`Weak` / `Medium` / `Strong`) synced with **Generate**, audio-primary speaker gender detection (`Male` / `Female`), and automatic retry recovery.
-- **Built-In 5-Pass Deterministic SRT QC Engine**: Runs automatically inside the native Node backend with zero external scripts or dependencies required:
-  1. Structure & non-empty cue validation plus automatic bracketed SFX/song stripping (`[music]`, `(laughs)`, `[applause]`)
-  2. Monotonic timestamp ordering, 1-speaker-per-cue enforcement, overlap protection, and duration bounds
-  3. Markdown stripping, TTS-friendly number/punctuation formatting, and automatic detection of leaked foreign scripts
-  4. Unicode NFC normalization, zero-width space cleanup, and Khmer `coeng` (`U+17D2`) cluster repair
-  5. Khmer pacing limits synced with Auto Fit (`Weak` / `Medium` / `Strong`) and automatic collapse of repetition-loop cues
-- **Seamless Auto Sync End**: Automatically synchronizes subtitle cue endings with zero overlaps across **Transcribe**, **Read Screen**, **Import SRT**, **Run All**, and **Auto Dub**, plus manual **Sync END** alignment for cues, dubbed audio, logos, text layers, and blur covers.
-- **Live QC Inspector Badge in Subtitle Studio**: Displays a live `QC PASS` or `QC Issues` pill directly above the cue table with one-click jump-to-cue and **Auto-Fix All**.
-- **Read Screen Studio (OCR)**: Dedicated burned-in subtitle scanner synced with your video, featuring visual Subtitle Focus ROI cropping, Auto Fit strength guidance, resilient retry recovery, and automatic burned-in subtitle blur covers across single or multiple pages.
+### 1. Strict Online & 100% Offline Local AI Engines
+- **Online Cloud AI**: Direct multi-key **Google Gemini AI** (`Gemini 4 Helium`, `Gemini 4 Carbon`, `Gemini 4 Hydrogen`, `Gemini 4 Argon`, `Gemini 4 Neon`, `Gemini 3.5/2.5 Flash`) and **CodeCraft API**.
+- **100% Offline Local AI (Zero Internet Required After Install)**:
+  - **Option 1 — Fast CPU Pack**: `faster-whisper` INT8 + `NLLB-200 600M` INT8 Khmer Translator (recommended for Intel Core i5/i7 & 8–16 GB RAM).
+  - **Option 2 — Cinema LLM Pack**: `faster-whisper` + local **Ollama** (`Gemma 3` / `Qwen 2.5`) for natural cinema dialogue.
+  - **SenseVoice Local ASR**: Ultra-fast local speech recognition with emotion & event detection.
+- **Live PC Hardware Scan & Performance Monitor**: Inspects CPU, RAM, GPU, and disk space in **Settings → Performance** and recommends the optimal engine for your machine.
 
-### 2. Built-In Multi-Account REIYO RouterPool Console
-- **Clean Original Orbital Command Console**: Built-in multi-account Gemini Web routing and automatic quota-failover engine — works with Free, Pro, and Ultra Google accounts with zero API key required.
-- **Live 4-Tile Telemetry & Per-Gmail Credit Alerts**: Monitors **Engine Status**, **Pool Health**, combined **Credits Left**, average **Speed / Served Requests**, and per-Gmail daily quota progress bars with Near-Limit / Limit-Reached alerts.
-- **Instant Model Switching & Session Management**: Sign in multiple Google accounts, switch Gemini models live, re-verify cooled sessions in one click, and inspect real-time routing logs.
+### 2. Read Screen Studio (Offline PP-OCRv4 & Cloud OCR)
+- Reads burned-in Chinese/English/multilingual movie subtitles directly inside a resizable **Subtitle Focus Lens** ROI box.
+- Works **100% offline** via **RapidOCR PP-OCRv4** + local `faster-whisper` + `NLLB-200`, or online via Gemini AI.
+- Detects male/female actors, auto-creates optional **Erase Sub** blur boxes, and transfers video + translated Khmer subtitles directly to `T1` in one click (**Apply to T1**).
 
-### 3. Khmer & Multilingual AI Voice Dubbing, Auto Fit & AI Auto LipSync
-- **Piseth & Sreymom Original Neural Voices**: Authentic Khmer male (`Piseth`) and female (`Sreymom`) studio voices preserving original vocal tone via pitch-preserving FFmpeg `atempo`, running natively in Node with zero Python requirement.
-- **34,000+ Word Khmer Pronunciation Engine**: Built-in phonetic dictionary and custom pronunciation rule manager for accurate reading of complex Khmer clusters, Pali-Sanskrit terms, numbers, time expressions, locations, and cinema dialogue.
-- **Precision Auto Fit (`Weak` / `Medium` / `Strong`)**:
-  - Natural Khmer speed caps (`Weak`: max `1.16x`, `Medium`: max `1.30x`, `Strong`: max `1.48x`) with smart silent-gap borrowing so voices breathe naturally before speeding up.
-  - Zero mid-word WAV cutoffs and full respect for manual per-cue speed overrides.
-- **One-Click Auto Dub**: Automatically transcribes, translates using your active Auto Fit profile, isolates original vocals cleanly, synthesizes Piseth/Sreymom voices, resolves overlaps, and runs **Sync End** (with **AI Auto LipSync Studio** available on demand).
-- **Pro Studio Audio Mixer & Neural Vocal Isolation**: Dedicated bus volume controls (`V1`, `A1`, `BGM`), live VU metering, broadcast `-14 LUFS` loudness normalization, studio reverb presets, auto-ducking, and offline UVR-MDX-HQ3 / Demucs / DSP vocal removal (`Music+SFX`, `SFX Only`, `Music Only`, `Vocals Only`).
+### 3. Khmer AI Voice Dubbing, Zero-Cutoff Tail Engine & VoxCPM2
+- **Piseth & Sreymom Pure Original Tone**: Authentic Khmer male (`Piseth`) and female (`Sreymom`) neural voices with zero unwanted EQ coloration and single-pass pitch-preserving `atempo`.
+- **Single-Cap Natural AutoFit**: `Weak (≤ 1.12×)`, `Medium (≤ 1.24×)`, and `Strong (≤ 1.38×)` with silent-gap borrowing — never creates unnatural chipmunk speedups and never clips the last spoken Khmer syllable.
+- **VoxCPM2 Voice Cloning**: Upload reference voice folders into clean 3×3 voice cards to clone custom character voices.
+- **1-Click Generate Dub for All Pages**: Batch-synthesizes Khmer voices across an entire multi-episode season automatically.
+- **MDX-Net AI Vocal Isolation**: Offline `UVR-MDX-NET-Inst_HQ_3` vocal remover + FFmpeg DSP to cleanly separate background music & SFX from original dialogue.
 
-### 4. Subtitle Studio & 8-Track Professional Timeline Editor
-- **8-Track Professional Timeline**:
-  - `V1`: Main video and original audio (multi-clip split, trim, lossless turbo merge)
-  - `T1`: Subtitle cue track
-  - `A1`: AI dubbed audio clips and imported custom voice clips with decoded PCM waveforms
-  - `BGM`: Background music or isolated SFX/instrumental stem
-  - `TXT`: Free-style text overlays and animated templates
-  - `LGO`: Brand logos, imported images, and greenscreen sponsor overlays
-  - `FX`: Color grading and video filters
-  - `BLR`: Privacy blur and burned-in subtitle cover boxes
-- **Modern Subtitle Studio**: Word-synced karaoke highlighting, smooth transitions, rich badge presets, Khmer & Latin fonts, per-word styling, inline editing, timing nudge, overlap repair, ripple delete, loop audition, and `.srt` / `.vtt` / bilingual `.ass` export.
+### 4. Subtitle Studio, Casting & Khmer Pronunciation Dictionary
+- **Multi-Speaker Casting (`S1`–`S4+`) & Acting Emotions**: Automatic distinct voice assignment per character, clickable Cast dropdown, and per-cue emotions (`Normal`, `Angry`, `Sad`, `Whisper`, `Excited`, `Narrator`).
+- **Khmer Auto Split & Reading-Speed Guard**: Splits overly long Khmer lines at natural clause/word boundaries without breaking combining marks (`coeng`), flags lines above `22 CPS` (grapheme-aware), and runs **Auto-Optimize Timing** automatically.
+- **25,000+ Khmer Pronunciation Engine + JSON/CSV Backup**: Built-in phonetic rules for difficult Khmer words, Pali-Sanskrit, numbers, currency, time, and locations, plus custom rule editor with `.JSON` and Excel-ready UTF-8 `.CSV` import/export.
 
-### 5. Online & Offline Final Export (Hybrid CPU + GPU)
-- **Works 100% Online & Offline**: Export runs locally via bundled portable FFmpeg (`resources/bin/ffmpeg.exe`) with zero external network dependency.
-- **3-Way Compute Engine Selector**:
-  - **Hybrid CPU + GPU (Default)**: Multi-core CPU filters and audio mixing running in parallel with hardware GPU encoding (`NVIDIA NVENC` / `Intel QSV` / `AMD AMF`) plus automatic safe CPU `x264` fallback.
-  - **GPU Hardware** or **CPU Multi-Core** selectable anytime.
-- **100+ Episode Batch Export Picker**: Built-in episode search, `All` / `First 20` / `Current` quick actions, and smooth multi-episode export queue.
+### 5. Pro Multi-Track Timeline, Audio Waveforms, SFX & VU Meters
+- **Clean Default Tracks + Expandable Overlays**: Starts focused on `V1` (Video), `T1` (Subtitles), and `A1` (AI Dub), with expandable `SFX` (`S1`), `BGM`, `TXT`, `LGO`, `FX`, and `BLR` tracks.
+- **Modern Waveforms & ±50ms Sync Nudge**: Always-visible white rounded waveforms on `A1` dub clips over a subtle monochrome `V1` ghost shadow, plus `−50ms` / `+50ms` (Shift: `±10ms`) micro-sync controls and per-clip Reverb presets.
+- **Offline Cinematic SFX Library & L/R Peak-Hold VU Meters**: Built-in `Whoosh`, `Dramatic Hit`, `Suspense Rise`, `Heartbeat`, `Slap`, and `Ding` clips rendered cleanly in preview & export, monitored by independent L/R peak-hold meters with `0 dBFS` red `CLIP` detection.
 
-### 6. Ultra Key Greenscreen, Effects & Cinema Studio
-- **Upgraded Ultra Key Greenscreen**: Dual-stage green/blue hue dominance cutout with spill suppression, edge smoothness, shadow cleanup, live eyedropper, backdrop replacement (`Alpha`, `Solid Color`, `Blur BG`, `Photo`), and dedicated greenscreen video/image upload.
-- **16 Overlay Animations & Timed In/Out Controls**: `Static`, `Slide Up`, `Slide Down`, `Slide Left`, `Slide Right`, `Fade In`, `Pop In`, `Bounce In`, `Zoom In`, `Zoom Out`, `Swing`, `Pulse`, `Float`, `Shake`, `Glow Wave`, and `Spin` rendered 1:1 in preview and export.
-- **Channel Brand Packs, Smart 16:9 to 9:16 Auto-Reframe & Recap Hook Builder**: Save/apply complete channel looks in one click, auto-reframe widescreen footage to vertical `9:16`, and capture opening movie hooks directly from the playhead.
+### 6. Video Stage Drawer, Greenscreen, Cinema Intro/Outro & Batch Export Presets
+- **560px Blur-Backdrop Video Stage Drawer**: Aspect Ratio, Safe Zone Guide (with Subtitle Safe-Zone Auto-Avoid), Zoom, Flip, Rotate, Speed, Crop, Manual Watermark, Snapshot, Logo, Text, Effects, Smooth Ultra Key Greenscreen, Blur Box, and lag-free Fullscreen preview.
+- **Saved Batch Export Preset Profiles**: One-click **TikTok / Reels 9:16**, **YouTube 16:9 1080p**, **Facebook Drama 4:5**, **4K UHD**, **Native Match**, **Core i5 Turbo 720p**, plus **+ Save Profile** for recurring series.
+- **Online & Offline Hybrid CPU+GPU Export**: Local portable FFmpeg with NVIDIA NVENC / Intel QSV / AMD AMF + safe CPU fallback, smooth Cinema Intro/Outro fading, and **Export All Pages (`EP01.mp4`–`EP20.mp4`)** with cancel/retry and overwrite protection.
 
-### 7. Multi-Page Batch Workflow (125+ Episodes) & Folder-Tab Pages Bar
-- **Wider Ergonomic Workspace Sidebar**: Expanded video stage & 12-tile Workspace Tools deck (`Load Media`, `Load BGM`, `Load Voice`, `Load Image`, `Upload Folder`, `Mute Voice`, `Isolate Voice`, `Import SRT`, `Export SRT`, `Intro & Outro`, `Transcribe`, and `Generate`).
-- **Modern Folder-Tab Bottom Pages Bar**: Clean OS/IDE-style folder tabs along the bottom bar with folder icons, episode numbers, drag-to-reorder, double-click rename, status indicators, inline `+ Add Page`, smooth horizontal scroll controls (`< >`), and one-click **Apply Pages**.
-- **Async IndexedDB Auto-Backup**: Zero-stutter project recovery for huge multi-episode seasons without hitting browser `localStorage` limits.
-
-### 8. 5 Full-Workspace Themes, Clean Topbar & Security
-- **5 Curated Full-Workspace Themes** (applied seamlessly across the entire app — surfaces, sidebar, topbar, video monitor, timeline, folder bar, modals, and RouterPool):
-  1. **Studio Indigo** (Default)
-  2. **Deep Ocean**
-  3. **Emerald Mastering**
-  4. **Cinema Gold**
-  5. **Velvet Crimson**
-- **Light & Dark Mode**: Instant smooth switching paired cleanly with all 5 workspace themes.
-- **Clean Distraction-Free Topbar & Official Brand Logo**: Minimal executive glass header featuring the official ReiyoDubber Studio logo, quick Save/Open `.reiyo`, Undo/Redo, RouterPool, Studio Visa Pass, Language switcher (`EN` / `KH`), View Scale (`90%–115%`), Shortcuts, Theme toggle, and Settings.
-- **Hardware-Bound Security & Lock Key**: Studio Visa Pass (`RYO1`), separate RouterPool license (`RYR1`), optional Studio Lock Password, and JSON settings backup/restore.
+### 7. Movie-Ticket Multi-Page Bar, Crash Recovery & 5 Themes
+- **Movie-Ticket Bottom Pages Bar**: Reorderable multi-episode tabs with inline `+` add page, horizontal scroll, and **Apply Pages**.
+- **30-Second Atomic Crash Recovery**: Dual-slot auto-backup with **Restore**, **Preview**, **Discard**, and missing-media relinking after any unexpected shutdown.
+- **5 Full-Workspace Themes (Light & Dark) + Bilingual UI**: Full English and Khmer (`EN` / `KH`) interface across every panel, modal, and button.
 
 ---
 
 ## Quick Start Workflow
 
-1. **Load Video**: Click **Load Media** (or **Upload Folder**). Choose **Separate Pages** for multi-episode batches or **Merge** for a single continuous timeline.
-2. **Transcribe & Translate**: Click **Transcribe** (or **Read Screen** for burned-in subtitles, or **Auto Dub** for full automation). Built-in 5-Pass SRT QC + Auto Fit + Seamless Sync END run automatically.
-3. **Isolate Vocals**: Click **Isolate Voice** to strip original dialogue while preserving movie SFX and background music cleanly.
-4. **Dub AI Voices**: Pick **Auto Fit** (`Weak` / `Medium` / `Strong`), verify **Piseth** / **Sreymom**, and click **Generate**.
-5. **Style & Composite**: Customize Khmer subtitle badges, add Logos / Images (**Load Image**), custom audio (**Load Voice**), **Ultra Key Greenscreen** overlays, **Channel Brand Packs**, and **Intro & Outro / Hook**.
-6. **Final Render**: Click **Final Render** to export crisp 1:1 MP4/MOV/WebM video (works **Online & Offline** with **Hybrid CPU + GPU**).
+1. **Load Media**: Click **Load Media** (or **Upload Folder** for multi-episode batches — choose **Separate Pages** or **Merge**).
+2. **Transcribe & Translate**: Pick **Online** (Gemini / CodeCraft) or **Offline Local** (`faster-whisper` + `NLLB-200` / `Ollama`) in **Settings → Transcribe**, then click **Transcribe** or open **Read Screen Studio** for burned-in subtitles.
+3. **Isolate Original Vocals**: Click **Isolate Voice** (right-click to pick **MDX-Net AI** or fast DSP) to keep clean movie BGM & SFX.
+4. **Generate Khmer Dub**: Choose **AutoFit** (`Weak` / `Medium` / `Strong`), verify actor voices (`S1`, `S2`, ...), and click **Generate** (or **Generate All Pages**). Use **±50ms** on any `A1` clip to micro-sync dramatic lines.
+5. **Style & Add SFX**: Adjust subtitle style, blur boxes, logos, greenscreen, intro/outro, and drop cinematic SFX onto the `SFX` track.
+6. **Export**: Open **Export**, pick a saved **Batch Export Preset Profile** (`TikTok 9:16`, `YouTube 16:9`, `Facebook 4:5`, or your custom profile), and render single or **All Pages (`EP01.mp4`–`EP20.mp4`)** 100% locally.
 
 ---
 
 ## Installation & Automatic Updates
 
 ### New Installation
-1. Download `ReiyoDubber Studio Setup 1.0.0.exe` (or `ReiyoDubber-Studio-v1.0.0-Setup.zip`) from the **GitHub Releases** page.
-2. Run the installer and follow the on-screen Hardware Readiness Scan wizard.
+1. Download `ReiyoDubber Studio Setup 1.0.5.exe` from the **GitHub Releases** page.
+2. Run the Windows installer and follow the setup wizard.
 3. Launch **ReiyoDubber Studio** from your Desktop or Start Menu.
 
 ### Updating an Existing Installation
-1. Open **ReiyoDubber Studio**.
-2. Go to **Settings -> About -> Check for Updates**.
-3. Click **Download & Install Update** — the app downloads the latest release, verifies SHA-256, installs cleanly, and restarts automatically while preserving all keys and accounts.
+1. Open **ReiyoDubber Studio** and go to **Settings → About → Check for Updates**.
+2. Click **Download & Install Update** to upgrade smoothly while preserving your license, custom export presets, and pronunciation dictionary.
 
 ---
 
@@ -137,62 +122,46 @@ Translate · Transcribe · Dub · Style · Render
 | Component | Minimum | Recommended |
 | --- | --- | --- |
 | **OS** | Windows 10 (64-bit) | Windows 10 / 11 (64-bit) |
-| **CPU** | 4-Core x64 Processor | 8-Core+ Intel / AMD Processor |
+| **CPU** | 4-Core x64 Processor (Intel Core i5 / Ryzen 5) | 8-Core+ Intel / AMD Processor |
 | **RAM** | 8 GB | 16 GB or higher |
-| **GPU** | Integrated Graphics | NVIDIA NVENC / AMD AMF / Intel QSV GPU for Hybrid rendering |
-| **Storage** | 2 GB free disk space | 10 GB+ SSD free space for media & exports |
-| **Network** | Optional (required only for online Gemini Web AI & Edge TTS; startup, editing & Final Export work 100% offline) | Broadband connection for AI Transcribe/Dub |
+| **GPU** | Integrated Graphics | NVIDIA NVENC / Intel QSV / AMD AMF GPU |
+| **Storage** | 2 GB free space | 10 GB+ SSD free space (for offline AI packs & exports) |
+| **Network** | Optional (required only for online Gemini/Edge TTS & initial offline pack download) | Broadband for Cloud AI |
 
 ---
 
 ## Keyboard Shortcuts
 
-Press **`?`** anytime inside ReiyoDubber Studio to view or customize all shortcuts (**Settings -> Shortcuts**):
+Press **`?`** anytime inside ReiyoDubber Studio (**Settings → Shortcuts**):
 
-- **`Space`**: Play / Pause video preview
-- **`Ctrl + S`**: Save `.reiyo` project bundle
-- **`Ctrl + Z` / `Ctrl + Shift + Z`**: Undo / Redo edit history
-- **`B`**: Toggle A/B Original Audio Compare
-- **`C`**: Razor Split selected clip at playhead
-- **`Escape`**: Close active modal or inspector overlay
-
----
-
-## Activation, Licensing & Support
-
-- **Studio Activation (`RYO1`)**: Open **Settings -> Account**, copy your Machine Hardware Key (**HWID**), and activate your Studio Visa Pass.
-- **RouterPool Activation (`RYR1`)**: Separate hardware-bound activation key for the built-in multi-account Gemini Web Router Console.
-- **Direct Admin & Technical Support**:
-  - Open **Settings -> Contact & Support** to compose a diagnostic ticket with studio version and HWID attached automatically.
-  - Telegram Admin / Lead Developer: **`@reiyoxx9698`**
+- **`Space`**: Play / Pause preview
+- **`S`**: Split clip at playhead
+- **`[` / `]`**: Nudge selected cue timing
+- **`1`–`4`**: Switch speaker/actor quick presets
+- **`Ctrl + S`**: Save `.reiyo` project file
+- **`Ctrl + Z` / `Ctrl + Shift + Z`**: Undo / Redo
+- **`Escape`**: Close active modal or drawer
 
 ---
 
-## Khmer Documentation (ឯកសារណែនាំពេញលេញជាភាសាខ្មែរ)
+## Activation & Support
+
+- **Studio Activation (`RYO1`)**: Open **Settings → Account** to activate or manage your Studio Pass.
+- **Lead Developer / Admin (Telegram)**: [`@reiyoxx9698`](https://t.me/reiyoxx9698)
+- **Customer Service / Support (Telegram)**: [`@tokitoohororo`](https://t.me/tokitoohororo)
+
+---
+
+## Khmer Documentation (ឯកសារណែនាំជាភាសាខ្មែរ)
 
 ### ទិដ្ឋភាពទូទៅ
-**ReiyoDubber Studio v1.0.0** គឺជាកម្មវិធីស្ទូឌីយោដ៏ទំនើប និងគ្រប់ជ្រុងជ្រោយសម្រាប់កុំព្យូទ័រ Windows ដែលបង្កើតឡើងសម្រាប់អ្នកធ្វើវីដេអូសង្ខេបរឿង អ្នកបកប្រែរឿងភាគ Anime និងស្ទូឌីយោផលិតវីដេអូ ដើម្បី **បកប្រែ ដកស្រង់អក្សរ បញ្ចូលសំឡេង AI ខ្មែរ រចនាអក្សររត់ កាត់ផ្ទៃបៃតង និងបញ្ចេញវីដេអូ 1:1 ទាំង Online និង Offline** នៅក្នុងកម្មវិធីតែមួយ។
+**ReiyoDubber Studio v1.0.5** គឺជាកម្មវិធីស្ទូឌីយោដ៏ទំនើបសម្រាប់កុំព្យូទ័រ Windows ដើម្បី **ដកស្រង់អក្សរ អានអក្សរលើអេក្រង់ (Read Screen OCR) បកប្រែ បញ្ចូលសំឡេង AI ភាសាខ្មែរ កាត់ត Timeline លាយសំឡេង SFX និងបញ្ចេញវីដេអូ 1:1 ទាំង Online និង Offline**។
 
-### មុខងារសំខាន់ៗទាំងអស់
+### អ្វីថ្មីក្នុងជំនាន់ v1.0.5
+- **លែងដាច់កន្ទុយសំឡេង AI ខ្មែរ**: កែសម្រួលប្រព័ន្ធកាត់សំឡេងស្ងាត់ (`-44 dBFS` + កន្ទុយធម្មជាតិ `95ms`) និងការពារកន្ទុយសំឡេងពេលប្រើ AutoFit, VoxCPM2, Live Playback និង Export 100%។
+- **ប៊ូតុងរំកិលសំឡេង ±50ms លើ A1**: ផ្គូផ្គងសំឡេងបញ្ចូលឱ្យត្រូវមាត់តួអង្គយ៉ាងច្បាស់ក្នុងមួយចុច (ចុច `Shift` សម្រាប់ `±10ms`)។
+- **Batch Export Preset Profiles**: មានគំរូរួចជាស្រេចសម្រាប់ **TikTok / Reels 9:16**, **YouTube 16:9 1080p**, **Facebook Drama 4:5** និងអាច **+ Save Profile** រក្សាទុកប្រើលើកក្រោយដោយស្វ័យប្រវត្តិ។
+- **នាំចូល / នាំចេញវចនានុក្រមបញ្ចេញសំឡេងខ្មែរ (`.JSON` / `.CSV`)**: រក្សាទុកឈ្មោះតួអង្គ និងពាក្យខ្មែរពិសេស ដើម្បីចែករំលែកឆ្លងរឿង ឬកុំព្យូទ័រផ្សេងទៀត។
+- **Offline Local AI 100% + Gemini 4 Helium**: គាំទ្រ **faster-whisper**, **SenseVoice**, **NLLB-200**, **Ollama**, និង **RapidOCR** ក្នុងម៉ាស៊ីនផ្ទាល់ និងគាំទ្រ **Gemini 4 Helium** សម្រាប់ Online។
+- **ទំនាក់ទំនង Admin / Dev**: Telegram [`@reiyoxx9698`](https://t.me/reiyoxx9698) · **Support**: [`@tokitoohororo`](https://t.me/tokitoohororo)
 
-1. **ប្រព័ន្ធ AI Transcribe, Translate, Read Screen & 5-Pass SRT QC + Auto Sync End**
-   - ភ្ជាប់ផ្ទាល់ 1:1 ជាមួយ Gemini Web Router សម្រាប់ **Transcribe**, **Translate**, **Read Screen OCR**, **Run All** និង **Auto Dub** ដោយកំណត់ម៉ោងចាប់ផ្តើម/បញ្ចប់តាមសំឡេងពិត (`HH:MM:SS,mmm`), ប្រើ **Auto Fit** (`Weak / Medium / Strong`) និងបែងចែកសំឡេងប្រុស/ស្រីស្វ័យប្រវត្តិ។
-   - **5-Pass SRT QC ភ្ជាប់ស្រាប់ក្នុងកម្មវិធី**: ផ្ទៀងផ្ទាត់អក្សររត់ ជួសជុល Markdown កាត់ SFX `[music]` ការពារអក្សរបរទេសលាយឡំ លុបជួរនិយាយដដែលៗ និងជួសជុលជើងអក្សរខ្មែរ (`coeng`) ដោយស្វ័យប្រវត្តិ មិនត្រូវការ Python ខាងក្រៅឡើយ។
-   - **Auto Sync End ស្វ័យប្រវត្តិ**: តម្រឹមចុង Subtitle និងសំឡេងបញ្ចូលដោយរលូនគ្មានចន្លោះកាត់ដាច់ និងការពារការជាន់ម៉ោង 100%។
-
-2. **REIYO RouterPool ភ្ជាប់ផ្ទាល់ក្នុងកម្មវិធី**
-   - ប្រព័ន្ធបង្វិលគណនី Google Gemini Web ស្វ័យប្រវត្តិពេលជាប់ Quota (មិនត្រូវការ API Key) ជាមួយផ្ទាំងស្ទាយដើមស្អាត រហ័ស និងបង្ហាញស្ថានភាព Engine, Pool Health, Credits Left និងការជូនដំណឹងពេល Gmail ជិតអស់កូតា។
-
-3. **សំឡេង AI ខ្មែរ Piseth & Sreymom + Auto Fit ធម្មជាតិ**
-   - សំឡេងប្រុស **ពិសិដ្ឋ (Piseth)** និងសំឡេងស្រី **ស្រីមុំ (Sreymom)** រក្សាទឹកដមដើម 100% ជាមួយវចនានុក្រមពាក្យបញ្ចេញសំឡេងខ្មែរជាង **34,000+ ពាក្យ**។
-   - **Auto Fit (`Weak` / `Medium` / `Strong`)**: ខ្ចីចន្លោះស្ងាត់មុនជួរបន្ទាប់ដើម្បីកុំឱ្យសំឡេងនិយាយលឿនពេក និងមិនកាត់ពាក្យចុងប្រយោគ។
-   - **Isolate Voice**: ញែកសំឡេងដើមចេញដោយរក្សាភ្លេង និង SFX យ៉ាងច្បាស់ស្អាត (គាំទ្រ Offline UVR-MDX-HQ3, Demucs និង Fast DSP)។
-
-4. **Final Export ទាំង Online & Offline (Hybrid CPU + GPU) & របារទំព័រ Folder ទំនើប**
-   - **Final Export (Hybrid CPU + GPU)**: ដំណើរការក្នុងម៉ាស៊ីន 100% ទាំងមាន និងគ្មានអ៊ីនធឺណិត ប្រើ CPU + NVIDIA/Intel/AMD GPU ព្រមគ្នា និងប្តូរទៅ CPU ស្វ័យប្រវត្តិពេល GPU មិនគាំទ្រ។
-   - **Sidebar ធំទូលាយ & របារទំព័រខាងក្រោមរាង Folder**: គាំទ្រគម្រោងធំ 125+ ទំព័រយ៉ាងរលូន អាចអូសតម្រៀប ចុចពីរដងប្តូរឈ្មោះ ចម្លងទំព័រ និង **Apply Pages** ក្នុងមួយចុច។
-
-5. **5 Workspace Themes ទំនើប ឡូហ្គោដើមផ្លូវការ និងការអាប់ដេតស្វ័យប្រវត្តិ**
-   - មាន **5 Theme ប្រណីត** (`Studio Indigo`, `Deep Ocean`, `Emerald Mastering`, `Cinema Gold`, `Velvet Crimson`) អនុវត្តទូទាំង Workspace ទាំង Light និង Dark Mode, Topbar ស្អាតវិជ្ជាជីវៈ និងរក្សាឡូហ្គោដើមផ្លូវការ។
-   - អាប់ដេតក្នុងកម្មវិធីតាម **Settings -> About -> Check for Updates**។
-   - ទំនាក់ទំនង Admin ដើម្បីសុំ Activation Key (`RYO1` / `RYR1`) ឬជំនួយបច្ចេកទេស៖ Telegram **`@reiyoxx9698`**។
