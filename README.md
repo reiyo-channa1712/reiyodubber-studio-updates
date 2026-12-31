@@ -113,8 +113,8 @@ npm run electron:build
 ## Installer Verification (v1.0.6)
 
 - **Installer File:** `ReiyoDubber Studio Setup 1.0.6.exe` (`ReiyoDubber.Studio.Setup.1.0.6.exe`)
-- **Size:** `396.06 MB` (`415,304,235 bytes`)
-- **SHA-256:** `BB3A23C7927B0BEC94CCD1BF0C20E760E54B2E0D06777416F75DC528603BAA03`
+- **Size:** `396.07 MB` (`415,304,817 bytes`)
+- **SHA-256:** `BF3B752682F06D3035D74606FC4C31E52B17705DCA42DC1C34AE4DC45FCC5FD4`
 
 ---
 
