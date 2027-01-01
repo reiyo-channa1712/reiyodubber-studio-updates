@@ -1,62 +1,51 @@
-# ReiyoDubber Studio v1.0.6 PRO
+<p align="center">
+  <img src="build/icon.png" alt="ReiyoDubber Studio Logo" width="128" height="128" />
+</p>
 
-**All-in-One AI Movie Dubbing, Subtitle Authoring, Greenscreen Compositing & Cinema Production Suite for Windows** — engineered for high-speed **Khmer** and multilingual video localization with hardware-accelerated FFmpeg rendering, neural voice synthesis, voice cloning, and multi-episode batch production.
+<h1 align="center">ReiyoDubber Studio v1.0.6 PRO</h1>
 
-![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=flat-square)
-![Version](https://img.shields.io/badge/Version-1.0.6%20PRO-6366F1?style=flat-square)
-![Engine](https://img.shields.io/badge/Render%20Engine-FFmpeg%20Hardware%20CFR-10B981?style=flat-square)
-![Runtime](https://img.shields.io/badge/Stack-Electron%20%2B%20React%2019%20%2B%20Node.js-F59E0B?style=flat-square)
+<p align="center">
+  <strong>All-in-One AI Movie Dubbing, Subtitle Authoring, Greenscreen Compositing &amp; Cinema Production Suite for Windows</strong><br />
+  Engineered for high-speed <strong>Khmer</strong> &amp; multilingual localization with adaptive All-PC-Specs FFmpeg rendering, neural voice synthesis, voice cloning, and multi-episode cinema production.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=flat-square" alt="Platform Windows x64" />
+  <img src="https://img.shields.io/badge/Version-1.0.6%20PRO-6366F1?style=flat-square" alt="Version 1.0.6 PRO" />
+  <img src="https://img.shields.io/badge/Engine-FFmpeg%20All--PC%20Hardware%20%2B%20CPU-10B981?style=flat-square" alt="FFmpeg Engine" />
+  <img src="https://img.shields.io/badge/Stack-Electron%20%2B%20React%2019%20%2B%20Node.js-F59E0B?style=flat-square" alt="Tech Stack" />
+</p>
 
 ---
 
 ## Key Features
 
 ### AI Transcription, Translation & Cast Management
-- **Multi-Engine Speech Recognition & Translation:** Supports **Google Gemini** (multi-key auto-rotation), **ReiyoPool PRO** local bridge routing, **CodeCraft AI**, and offline **SenseVoice / QwenAudio** local neural models.
-- **Speaker Diarization & Cast Casting (`S1`–`S9`):** Automatically detects character genders, pitch profiles, and speaking turns, assigning distinct male/female neural voice presets or cloned character voices per speaker.
-- **Auto-Split & Auto-Optimize Timing:** Splits long Khmer lines cleanly while preserving speaker metadata and cross-talk, flags >22 CPS reading speed using Khmer grapheme clusters, and supports ±50ms precision audio nudging.
+- **Multi-Engine Speech Recognition & Translation:** Supports **Google Gemini** (multi-key auto-rotation), **ReiyoPool PRO** local bridge routing, **CodeCraft AI**, and offline **SenseVoice / QwenAudio** local neural models with full emotion & source-language detection.
+- **Speaker Diarization & Cast Casting (`S1`–`S9`):** Detects character genders, pitch profiles, and speaking turns, assigning distinct male/female neural voice presets or cloned character voices per speaker.
+- **Auto-Split & Smart Timing:** Clean Khmer line splitting preserving speaker metadata, >22 CPS reading-speed alerts using Khmer grapheme clusters, and ±50ms precision audio nudging.
 
-### Khmer Neural Voice, VoxCPM2 Voice Cloning & Pronunciation
-- **Khmer & Multilingual Neural TTS:** Built-in high-clarity voices (`Piseth`, `Sreymom`, dramatic/narrator profiles) with per-cue speed sliders, emotion presets, and **Auto-Fit Lip-Sync** (Weak / Medium / Strong) that preserves soft Khmer final consonants.
-- **VoxCPM2 Local/Remote Voice Bank:** Clone character voices directly from reference audio clips and reuse them across cues and episodes.
-- **301-Rule Khmer Pronunciation Dictionary:** Built-in phonetic mapping for tricky Khmer words, Pali/Sanskrit loanwords, and foreign character names, with inline editing plus **JSON / CSV** import and export.
+### Khmer Neural Voice, VoxCPM2 Voice Clone Studio & Pronunciation
+- **Khmer & Multilingual Neural TTS:** High-clarity voices (`Piseth`, `Sreymom`, dramatic/narrator profiles) with per-cue speed sliders, emotion presets, and **Auto-Fit Lip-Sync** (Weak / Medium / Strong) preserving soft Khmer final consonants.
+- **VoxCPM2 Voice Clone Studio (Built-in Web App):** Launch the dedicated local Voice Clone Studio directly from Settings to design voices by instruction/prompt, preview audio, rename, and save directly into your Studio voice bank.
+- **301-Rule Khmer Pronunciation Dictionary:** Built-in phonetic mapping for Khmer words, Pali/Sanskrit loanwords, and character names, with inline editing plus **JSON / CSV** import and export.
 
 ### Vocal Isolation, Audio Mixer & Broadcast Mastering
-- **100% Movie Vocal Remover (MDX-Net ONNX):** Bundles `UVR-MDX-NET-Inst_HQ_3.onnx` to strip original character dialogue while retaining background music and movie SFX cleanly.
-- **Studio Audio Mixer & DSP Bus:** Independent volume/mute controls for Original Audio (`V1`), AI Dubbing (`A1`), Background Music (`BGM`), and dedicated Cinematic SFX clips (6 built-in offline synthesized presets).
-- **Auto Sidechain BGM Ducking & -14 LUFS Mastering:** Smooth 120ms automatic music ducking gated cleanly to active dubbed audio, paired with YouTube/TikTok `-14 LUFS` true-peak loudness normalization.
+- **100% Movie Vocal Remover (MDX-Net ONNX):** Bundles `UVR-MDX-NET-Inst_HQ_3.onnx` to strip original character dialogue while keeping background music and movie SFX cleanly.
+- **Studio Audio Mixer & DSP Bus:** Independent volume/mute controls for Original Audio (`V1`), AI Dubbing (`A1`), Background Music (`BGM`), and dedicated SFX clips.
+- **Auto Sidechain BGM Ducking & -14 LUFS Mastering:** Smooth 120ms automatic music ducking synced to active dubbed speech (including speed-scaled exports), paired with `-14 LUFS` true-peak loudness normalization.
 
-### Video Stage, Pro Text, Greenscreen & Cinema Effects
-- **13 Slide-Out Stage Tools ("Swap Page"):** Aspect & Fit, Color & FX (35+ Pro Studio Look presets), Text Layers, Logos & Video Overlays, Greenscreen Ultra Key, Privacy Blur / Read Screen auto-subtitle-cover detection, Crop, Trim, and multi-page `Apply to Pages` sync.
-- **Pro Text & 60fps Scroll Ticker Mode:** Separated Khmer & English visual font card grid, rich per-span formatting, background box & padding, and native FFmpeg RAM-looped **Scroll Ticker** (`RTL`, `LTR`, `Up`, `Down`) with optional breaking-news left badge.
-- **Greenscreen Ultra Key:** Supports main-stage chroma keying (`Solid`, `Gradient`, `Image`, `Blur`, `Matte View`, `Invert Mask`) as well as native FFmpeg high-FPS **Greenscreen Video Overlays** with edge choke and green/blue spill suppression.
-- **10 Workspace Themes (Light & Dark):** Synchronized across every workspace panel, modal, and inspector, with clean instant startup (no blocking boot splash).
+### Video Stage, Pro Text, Greenscreen & Image Animations
+- **13 Slide-Out Stage Tools:** Aspect & Fit, Color & FX (35+ Studio LUT presets), Pro Text Layers, Logos & Video Overlays, Greenscreen Ultra Key, Privacy Blur / Read Screen auto-subtitle-cover detection, Crop, Trim, and multi-page `Apply to Pages` sync.
+- **Pro Text, Selected-Word Styling & 60fps Scroll Ticker:** Separated Khmer & English visual font cards, live Freestyle Selected-Word Color/Font/Bold/Italic styling, background boxes, and native FFmpeg **Scroll Ticker** (`RTL`, `LTR`, `Up`, `Down`) with optional left badge.
+- **Greenscreen Ultra Key & Eyedropper:** Real-time WebGL + 2D chroma keying for both stage video and static/video overlays with localized halo despill, edge choke, `Solid` / `Gradient` / `Image` / `Blur` / `Alpha` backgrounds, and pixel-exact unkeyed eyedropper sampling.
+- **Image & Logo Scroll Animations:** Full `Scroll Up`, `Scroll Down`, `Scroll Left`, and `Scroll Right` continuous animations with speed control across both live preview and exported video.
 
-### Smooth 24/30/60 FPS Hardware Export & Multi-Page Cinema Production
-- **Frame-Exact Animated Subtitles & Karaoke:** Supports `Fade In`, `Pop In`, `Slide Up`, `Glow Pulse`, `Karaoke Gold`, `Karaoke Pill`, and `Karaoke Pop` quantized onto the exact integer export frame grid (`24`/`30`/`60fps`) with cubic-bezier/spring parity matching the live Workspace 1:1.
-- **Hardware GPU Acceleration:** Auto-detects **NVIDIA NVENC** (`h264_nvenc` / `hevc_nvenc`), **Intel QuickSync** (`h264_qsv` / `hevc_qsv`), and **AMD AMF** (`h264_amf`) with fast multi-threaded `libx264` fallback and Hybrid/GPU/CPU compute selector.
-- **Cinema Intro, Outro, Movie Hook & Sponsor Package:** Dedicated sequential Intro/Outro transitions (zero overlap over main movie dialogue), plus multi-page **Separate** (`EP01.mp4`–`EP99.mp4`, Intro on first video only, Outro on last video only) and **Merge** (single combined movie with Intro at start and Outro at end).
-- **Multi-Format Output:** `.mp4` (H.264 / H.265 HEVC), `.mov`, `.mkv`, `.webm`, `.avi`, `.gif`, standalone `.wav`/`.mp3` audio, `.png` HD thumbnail snapshot, and `.srt` subtitles (including merged `.srt`).
-
----
-
-## What's New & Fixed in v1.0.6
-
-### Export Engine — Smooth 60 FPS Animated Subtitles & Greenscreen
-- **Fixed Greenscreen Video Overlay Rejection (`HTTP 400`):** Added `'videologo'` to `/api/export/compose-part` so greenscreen video overlays stay on the native hardware FFmpeg pipeline instead of falling back to CPU browser recording.
-- **Frame-Exact 24/30/60 FPS Subtitle Animations:** Removed the 30fps export cap, switched overlay slicing and `overlays.ffconcat` to exact integer frame counts (`(frames / fps).toFixed(6)`), locked `[vbase]`, `[bg_src]`, `[vl_*]`, and `[ov_cfr]` to an identical `1/fps` timebase, and deduplicated shared PNG uploads.
-- **1:1 Workspace Easing & Karaoke Timing Fix:** Replaced linear animation curves with exact CSS `cubic-bezier` / spring overshoot curves matching the live stage, and switched Karaoke word bounce from normalized word fraction to real elapsed seconds (`220ms`/`260ms`) so slow words never stretch or freeze mid-pop.
-- **Greenscreen Filtergraph Optimization:** Moved `fps` + `settb` + `trim` ahead of `scale`, `colorkey`, and `despill` on video overlays and Cinema Sponsor clips, added `chromaEdgeChoke` / `chromaInvertMask` / `chromaMatteView` parity, and resolved the FFmpeg `lutrgb` Invert Mask issue.
-- **Multi-Page Intro & Outro Precision:** Separate batch export attaches Intro exclusively to the first episode and Outro exclusively to the last episode; Merge export places Intro once at the beginning and Outro once at the end.
-
-### Video Stage, UI/UX & Pro Parity
-- **Cloned Full Video Stage Slide-Out Tools & Pro Text Inspector:** Integrated all 13 quick & studio stage tools, single-video `Apply to Pages` guard, separated Khmer/English font grid, `Shadow` / `Max Width` / `BG Padding` controls, and 1:1 edge-to-edge **Scroll Ticker Mode**.
-- **Complete Modern SVG & Theme Overhaul:** Circular elevated topbar action buttons, custom duotone SVG icons with optical shadows across all panels, crisp zero-curve video frame, stacked 3-tier Cinema Fullscreen deck (controls seated cleanly under the video), subtle-curve smooth toggles, and full 10-theme Light/Dark support across all modals.
-- **Subtitle Studio & Timeline Polish:** Side-by-side Speed slider + borderless `1×` selector above a unified underline, equal-width `Default Male` / `Default Female` voice pills with widened dropdown popover, Ducking button gated cleanly until Generate Dub has audio, stable `480px` sidebar resize bounds, and instant app launch with the startup splash screen removed.
-
-### VoxCPM2 Khmer Pronunciation & Crash-Safe Database
-- **301 Unique Khmer Pronunciation Rules:** Deduplicated dictionary with inline rule editing, canonical Khmer Unicode ordering, SRT/ASS tag stripping, and gentle final-consonant preservation.
-- **Atomic Database Persistence & Crash Recovery:** Dual-slot crash recovery snapshots (`.reiyo` project bundle support with file association) and serialized atomic `.tmp` → `.bak` writes inside `%APPDATA%\ReiyoDubber Studio`.
+### Adaptive All-PC-Specs Hardware Export & Cinema Production
+- **Auto-Tuned for Every PC Spec:** Automatically profiles CPU cores, RAM, and GPU (**NVIDIA NVENC**, **Intel QuickSync**, **AMD AMF**, or strict multi-threaded **CPU** `libx264`) for smooth 24/30/60 FPS exports from 4-core laptops up to RTX workstations.
+- **Frame-Exact Animated Subtitles & Karaoke:** `Fade In`, `Pop In`, `Slide Up`, `Glow Pulse`, `Karaoke Gold`, `Karaoke Pill`, and `Karaoke Pop` quantized onto the exact export frame grid matching the live Workspace 1:1.
+- **Cinema Intro, Outro, Movie Hook & Sponsor Package:** Smooth `dip-to-black` / `cross-dissolve` transitions, multi-page **Separate** (Intro on first episode only, Outro on last episode only) and **Merge** (single combined movie with Intro at start and Outro at end).
+- **Multi-Format Output:** `.mp4` (H.264 / H.265 HEVC), `.mov`, `.mkv`, `.webm`, `.avi`, `.gif`, standalone `.wav`/`.mp3`, `.png` HD thumbnail snapshot, and speed-synced `.srt` subtitles.
 
 ---
 
@@ -65,8 +54,8 @@
 1. Download **`ReiyoDubber.Studio.Setup.1.0.6.exe`** from the [GitHub Releases](https://github.com/reiyo-channa1712/reiyodubber-studio-updates/releases/latest) page.
 2. Run the NSIS installer *(if Windows SmartScreen prompts, click **More info → Run anyway**)*.
 3. Launch **ReiyoDubber Studio** from your Desktop or Start Menu shortcut.
-4. *(Optional)* Double-click any saved **`.reiyo`** project file to open it directly in ReiyoDubber Studio.
-5. *(Optional)* Run **[ReiyoPool PRO](https://github.com/reiyo-channa1712/reiyopool-pro-releases)** in the background for multi-account Gemini Web & Google AI Studio API pool routing — Studio discovers it automatically.
+4. *(Optional)* Double-click any saved **`.reiyo`** project file to open it directly in Studio.
+5. *(Optional)* Run **[ReiyoPool PRO](https://github.com/reiyo-channa1712/reiyopool-pro-releases)** in the background for multi-account Gemini API pool routing.
 
 ---
 
@@ -91,7 +80,7 @@ npm install
 # Run live frontend (http://localhost:5174) + local backend (http://127.0.0.1:3001)
 npm run dev:full
 
-# Run regression test suite (17 tests)
+# Run regression test suite (27 tests)
 npx tsx --test tests/studio-regression.test.mjs
 
 # Lint, type-check, and build production bundle
@@ -105,16 +94,16 @@ npm run electron:build
 
 ## Privacy, Security & Clean Packaging
 
-- **100% Local Processing:** Source videos, `.reiyo` project files, AI voice caches, pronunciation rules, and exported masters remain strictly on your local computer under `%APPDATA%\ReiyoDubber Studio` and your chosen export folder.
-- **Zero-Secret Release Builds:** `electron-builder` explicitly excludes private keys, personal router accounts, saved local voices, license logs, and local runtime caches from every packaged installer.
+- **100% Local Processing:** Source videos, `.reiyo` project files, AI voice caches, pronunciation rules, and exported masters stay strictly on your machine under `%APPDATA%\ReiyoDubber Studio`.
+- **Zero-Secret Release Builds:** Packaged installers exclude private keys, router accounts, saved local voices, license files, and runtime caches.
 
 ---
 
 ## Installer Verification (v1.0.6)
 
-- **Installer File:** `ReiyoDubber Studio Setup 1.0.6.exe` (`ReiyoDubber.Studio.Setup.1.0.6.exe`)
-- **Size:** `396.07 MB` (`415,305,180 bytes`)
-- **SHA-256:** `2E55D58BA9524B808EE1BDA30449CFB9668571EF94C281090E481CE9ACAD8136`
+- **Installer File:** `ReiyoDubber Studio Setup 1.0.6.exe`
+- **Size:** `396.08 MB` (`415,324,141 bytes`)
+- **SHA-256:** `A98ADFE6816EA4F05C38ED720BA62FFFA2DC68486E808DFD454A8E0CBB6A89B5`
 
 ---
 
